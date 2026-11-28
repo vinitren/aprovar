@@ -1,0 +1,20 @@
+{
+  "nome": "Espaço Dream Eventos (exemplo)",
+  "marca": "Espaço Dream",
+  "assinatura": "Espaço Dream Eventos · cliente fictício da T Digital",
+  "fontes": "family=Outfit:wght@600;700&family=Atkinson+Hyperlegible:wght@400;700",
+  "estilo": {
+    "--fundo": "#EFE9DF",
+    "--cartao": "#ffffff",
+    "--moldura": "#f6f2ec",
+    "--tinta": "#1B2124",
+    "--corpo": "#2a3236",
+    "--suave": "#5d676b",
+    "--linha": "#ddd5c8",
+    "--acento": "#1F2A2E",
+    "--acento-escuro": "#121a1d",
+    "--serif": "\"Outfit\", Arial, sans-serif",
+    "--sans": "\"Atkinson Hyperlegible\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "--raio": "6px"
+  }
+}

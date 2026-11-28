@@ -221,4 +221,9 @@
   });
 
   if (!FINAL) { salvar(); atualiza(); }
+
+  // link com #peca-3-1 ou #posts: as peças são montadas aqui, depois do carregamento, então o navegador
+  // não acha a âncora sozinho. Rola até ela quando tudo estiver montado e de novo quando as imagens carregarem.
+  const vaiAncora = () => { const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (el) el.scrollIntoView({ behavior: "instant" }); };
+  vaiAncora(); window.addEventListener("load", vaiAncora); window.addEventListener("hashchange", vaiAncora);
 })();
