@@ -264,6 +264,12 @@
      caía no meio da foto, com a trilha em cima das costas do técnico. Agora ele começa onde a foto termina:
      7,7rem é o espaço do topo (logo e menu) e a trilha entra só na faixa escura do véu */
   .sv .eb-titulo { min-height: 0; padding-top: max(0px, calc(125vw - 7.7rem - 3.25rem)); }
+  /* 30/11, placa solar com a escova dupla (pedido dela): a escova fica a 87-90% da altura da foto, justo na faixa
+     escura do véu e embaixo da trilha. Nesta página o véu de baixo é curto e a trilha entra logo abaixo da foto */
+  .sv .foto-baixo .entrada-veu { background:
+    linear-gradient(180deg, rgba(8, 25, 42, .55) 0%, rgba(8, 25, 42, 0) 20%),
+    linear-gradient(0deg, var(--marinho) 0%, rgba(8, 25, 42, .35) 4%, rgba(8, 25, 42, 0) 9%); }
+  .sv .foto-baixo .eb-titulo { padding-top: max(0px, calc(125vw - 7.7rem + .75rem)); }
 }
 
 /* 30/11, decisão do Vinicius (versão B): a home no celular no mesmo molde das páginas de serviço, foto inteira e
