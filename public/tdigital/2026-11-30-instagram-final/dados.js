@@ -473,7 +473,7 @@ window.DADOS = {
      "id": "2-9",
      "titulo": "Do primeiro oi ao sinal pago",
      "ordem": "9 de 9",
-     "nota": "Igual ao de 30/11: a conversa da Mariana, a mesma do site. Foto da Mariana gerada por IA (cliente fictícia, marcada na capa).",
+     "nota": "Igual ao de 30/11: a conversa da Mariana, a mesma do site. Foto da Mariana gerada por IA (cliente fictícia, marcada na capa). Novo (30/11, noite): a IA no atendimento aparece de leve, numa linha no fim do slide 6 e num parágrafo da legenda, como no site.",
      "slides": [
       {
        "src": "img/2-9-1.webp",
@@ -516,7 +516,7 @@ window.DADOS = {
        "resumo": "Ver a legenda",
        "partes": [
         {
-         "texto": "Sábado, 10h12. A Mariana chamou.\n\nÀs 10h31 ela já tinha o valor, o que está incluso e as regras. Disse \"vou ver com meu marido\", e dois dias depois voltamos com a data. Visitou na quinta e pagou o sinal no mesmo dia.\n\nO que funcionou vira o roteiro da sua equipe: a primeira resposta pronta, as perguntas que separam cliente de curioso, a retomada de quem sumiu e cada orçamento com a data de voltar.\n\nCliente e conversa de exemplo. Quer a sua equipe respondendo assim? Comece pela análise sem custo, pelo link da bio.\n\n#atendimento #whatsappbusiness #vendas"
+         "texto": "Sábado, 10h12. A Mariana chamou.\n\nÀs 10h31 ela já tinha o valor, o que está incluso e as regras. Disse \"vou ver com meu marido\", e dois dias depois voltamos com a data. Visitou na quinta e pagou o sinal no mesmo dia.\n\nO que funcionou vira o roteiro da sua equipe: a primeira resposta pronta, as perguntas que separam cliente de curioso, a retomada de quem sumiu e cada orçamento com a data de voltar.\n\nCom o roteiro rodando, a IA aprende com essas conversas e responde fora do horário. No começo, a sua equipe aprova cada resposta.\n\nCliente e conversa de exemplo. Quer a sua equipe respondendo assim? Comece pela análise sem custo, pelo link da bio.\n\n#atendimento #whatsappbusiness #vendas"
         }
        ]
       }
