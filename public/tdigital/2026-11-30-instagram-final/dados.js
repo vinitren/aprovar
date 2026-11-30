@@ -17,17 +17,8 @@ window.DADOS = {
     {
      "id": "1-1",
      "titulo": "O perfil do @tdigitaltech",
-     "nota": "Nome e categoria iguais aos de hoje. A bio B usa o título do site e termina na análise sem custo, que é o pedido de todas as legendas; a A é a que está no ar desde 25/11. O link abre o WhatsApp já com o pedido da análise escrito. A simulação mostra a grade depois dos 9 posts, com a bio B.",
+     "nota": "Bio escolhida em 30/11 (noite): diz o que fazemos, não por onde o cliente compra (sai o \"quem vende pelo WhatsApp\"). 146 caracteres; o \"Peça a\" saiu porque o título do link já pede a análise. O link abre o WhatsApp já com o pedido da análise escrito.",
      "livre": true,
-     "escolhas": [
-      {
-       "pergunta": "Qual bio vai para o perfil?",
-       "opcoes": [
-        "B, a nova",
-        "A, a de hoje"
-       ]
-      }
-     ],
      "slides": [
       {
        "src": "img/1-1-1.webp",
@@ -45,12 +36,8 @@ window.DADOS = {
        "Agência de marketing"
       ],
       [
-       "Bio B (nova)",
-       "Anúncio que vira conversa. Conversa que vira venda. / Para quem vende pelo WhatsApp. Medimos toda semana. / Peça a análise sem custo no link abaixo."
-      ],
-      [
-       "Bio A (de hoje)",
-       "Mais cliente chegando pelo anúncio e virando venda no WhatsApp. / Captação, criativos, Instagram e páginas. Tudo medido toda semana."
+       "Bio",
+       "Cuidamos de como o cliente te encontra, te enxerga e te compra. / Instagram, página, anúncios e atendimento, medidos toda semana. / Análise sem custo:"
       ],
       [
        "Link",
