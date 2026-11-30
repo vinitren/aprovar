@@ -799,4 +799,5 @@ box-shadow: 0 0 0 100vmax rgba(2, 11, 20, .45); clip-path: inset(0 0 -100vmax 0)
 .sv .entrada-veu { background:
 linear-gradient(180deg, rgba(8, 25, 42, .55) 0%, rgba(8, 25, 42, 0) 20%),
 linear-gradient(0deg, var(--marinho) 0%, rgba(8, 25, 42, .7) 14%, rgba(8, 25, 42, 0) 36%); }
+.sv .eb-titulo { min-height: 0; padding-top: max(0px, calc(125vw - 7.7rem - 3.25rem)); }
 }

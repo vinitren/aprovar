@@ -260,4 +260,8 @@
   .sv .entrada-veu { background:
     linear-gradient(180deg, rgba(8, 25, 42, .55) 0%, rgba(8, 25, 42, 0) 20%),
     linear-gradient(0deg, var(--marinho) 0%, rgba(8, 25, 42, .7) 14%, rgba(8, 25, 42, 0) 36%); }
+  /* 30/11, print do Vinicius: o título continuava preso à altura da tela (min-height de 100svh, lá em cima) e
+     caía no meio da foto, com a trilha em cima das costas do técnico. Agora ele começa onde a foto termina:
+     7,7rem é o espaço do topo (logo e menu) e a trilha entra só na faixa escura do véu */
+  .sv .eb-titulo { min-height: 0; padding-top: max(0px, calc(125vw - 7.7rem - 3.25rem)); }
 }
