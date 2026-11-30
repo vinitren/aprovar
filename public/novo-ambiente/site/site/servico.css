@@ -265,3 +265,15 @@
      7,7rem é o espaço do topo (logo e menu) e a trilha entra só na faixa escura do véu */
   .sv .eb-titulo { min-height: 0; padding-top: max(0px, calc(125vw - 7.7rem - 3.25rem)); }
 }
+
+/* 30/11, decisão do Vinicius (versão B): a home no celular no mesmo molde das páginas de serviço, foto inteira e
+   título abaixo. Para voltar à versão aprovada em 15/11 (título em cima da foto), é só apagar este bloco */
+@media (max-width: 47.99rem) {
+  .sv-home .entrada { display: block; min-height: 0; }
+  .sv-home .entrada-foto, .sv-home .entrada-veu { bottom: auto; height: auto; aspect-ratio: 4 / 5; }
+  .sv-home .entrada-foto { clip-path: inset(0 0 2px 0); }
+  .sv-home .entrada-veu { background:
+    linear-gradient(180deg, rgba(8, 25, 42, .55) 0%, rgba(8, 25, 42, 0) 20%),
+    linear-gradient(0deg, var(--marinho) 0%, rgba(8, 25, 42, .7) 14%, rgba(8, 25, 42, 0) 36%); }
+  .sv-home .eb-titulo { min-height: 0; padding-top: max(0px, calc(125vw - 7.7rem - 1.5rem)); }
+}
