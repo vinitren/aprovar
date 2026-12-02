@@ -1,0 +1,14 @@
+{
+  "nome": "Novo Ambiente Service",
+  "marca": "Novo Ambiente",
+  "assinatura": "Novo Ambiente Service",
+  "fontes": "family=Source+Serif+4:wght@500;600&family=Instrument+Sans:wght@400;500;600",
+  "estilo": {
+    "--fundo": "#f4f8fa",
+    "--tinta": "#0b1d2e",
+    "--acento": "#0095da",
+    "--acento-escuro": "#006596",
+    "--serif": "\"Source Serif 4\", Georgia, serif",
+    "--sans": "\"Instrument Sans\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif"
+  }
+}
