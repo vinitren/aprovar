@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Colégio Expansão · preparo da conversa · T Digital</title>
+<!-- Página INTERNA (não mandar para a escola). Mesmo visual dos relatórios (identidade/relatorio).
+     Conteúdo: trentini/prospeccao/fichas/colegio-expansao/ (1-pesquisa, 1b-pesquisa-ia-escolas, 2-plano). 09/12/2026. -->
+<style>
+@font-face{font-family:'Bricolage Grotesque';font-weight:800;src:url(fontes/bricolage-grotesque-800-latin.woff2) format('woff2')}
+@font-face{font-family:'General Sans';font-weight:200 700;src:url(fontes/general-sans-variable.woff2) format('woff2')}
+:root{--noite:#0f2032;--noite2:#152a3d;--tinta:#091e2d;--azul:#035897;--azulm:#3878b8;--azulc:#56a8d8;--gelo:#eaeff8;--claro:#f4f7fa;--txe:#e8edf5;--txs:#a9b9c9;--corpo:#33444f;--suave:#556773;--linha:#d9e3ec;--linhae:#2a4258;--alerta:#b4480a;--d:'Bricolage Grotesque','Trebuchet MS',sans-serif;--t:'General Sans',system-ui,'Segoe UI',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:62px}
+body{font-family:var(--t);color:var(--corpo);font-size:17px;line-height:1.55;background:var(--claro);overflow-x:clip}
+h1,h2,h3{font-family:var(--d);font-weight:800;color:var(--tinta);letter-spacing:-.03em;line-height:1.08;text-wrap:balance}
+b,strong{color:var(--tinta);font-weight:650}
+a{color:var(--azul)}
+.w{max-width:880px;margin:0 auto;padding:0 20px}
+.faixa{background:var(--noite);color:var(--txe);padding:28px 0 34px;border-radius:0 0 22px 22px}
+.topo{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.topo img{height:28px}
+.selo{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;border:1.5px solid var(--azulc);color:var(--azulc);padding:6px 11px 5px;border-radius:999px}
+.quem{margin-top:34px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--azulc)}
+.faixa h1{color:#fff;font-size:clamp(29px,5.4vw,46px);margin-top:12px}
+.faixa h1 em{font-style:normal;color:var(--azulc)}
+.abre{margin-top:16px;color:var(--txs);font-size:17px}
+.abre b{color:var(--txe)}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:24px}
+.nums div{background:var(--noite2);border:1px solid var(--linhae);border-radius:16px;padding:14px 16px}
+.nums strong{display:block;font:800 34px/1 var(--d);color:#fff;letter-spacing:-.04em}
+.nums span{display:block;font-size:14px;margin-top:8px;line-height:1.3}
+.nums small{display:block;font-size:12px;color:var(--txs);margin-top:4px;line-height:1.35}
+nav{position:sticky;top:0;z-index:5;background:var(--claro);border-bottom:1px solid var(--linha)}
+nav .w{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-top:10px;padding-bottom:10px}
+nav a{flex:none;font-size:14px;font-weight:600;text-decoration:none;color:var(--tinta);background:#fff;border:1px solid var(--linha);border-radius:999px;padding:6px 13px}
+section{padding-top:48px}
+.et{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--azul);display:flex;align-items:center;gap:9px;margin-bottom:10px}
+.et::before{content:"";width:22px;height:2px;background:currentColor}
+h2{font-size:clamp(25px,4vw,34px);margin-bottom:12px}
+section h3{font-size:21px;margin:30px 0 10px}
+section p{margin-bottom:12px}
+.nota{font-size:13.5px;color:var(--suave);line-height:1.5}
+.caixa{background:#fff;border:1.5px solid var(--azulc);border-radius:16px;padding:18px 20px;margin:16px 0}
+.caixa p:last-child{margin:0}
+.aviso{border-left:3px solid var(--alerta);background:#fbefe8;border-radius:0 12px 12px 0;padding:14px 18px;margin:16px 0;font-size:16px}
+.aviso b{color:var(--alerta)}
+.funil{border-top:1.5px solid var(--tinta)}
+.funil>div{display:grid;grid-template-columns:170px 150px 1fr;gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--linha)}
+.funil h3{font-size:18px;margin:0}
+.funil p{margin:0;font-size:16px}
+.st{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px 3px;border-radius:999px;justify-self:start;white-space:nowrap;display:inline-block}
+.sim{background:var(--gelo);color:var(--azul)}
+.ruim{background:#fbe9df;color:var(--alerta)}
+.meio{background:#fdf3d3;color:#7a5c00}
+.falta{border:1.3px dashed #9fb0bf;color:var(--suave)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{font-size:11px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--suave);text-align:left;padding:0 10px 8px 0;border-bottom:1.5px solid var(--tinta)}
+td{padding:11px 10px 11px 0;border-bottom:1px solid var(--linha);vertical-align:top}
+.pontos{border-top:1px solid var(--linha);list-style:none}
+.pontos li{padding:10px 0;border-bottom:1px solid var(--linha)}
+.cards{display:grid;gap:14px}
+.ideia{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:18px 20px}
+.ideia header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.ideia h4{font:800 19px/1.2 var(--d);color:var(--tinta);letter-spacing:-.02em}
+.ideia>p{margin:8px 0 12px}
+.ideia dl{display:grid;grid-template-columns:105px 1fr;gap:6px 12px;border-top:1px solid var(--linha);padding-top:11px;font-size:15px}
+.ideia dt{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--azul);padding-top:3px}
+.acoes{display:grid;gap:11px;list-style:none;counter-reset:a}
+.acoes li{display:grid;grid-template-columns:30px 1fr;align-items:start;counter-increment:a}
+.acoes li::before{content:counter(a);width:23px;height:23px;border-radius:50%;background:var(--azul);color:#fff;font-size:12px;font-weight:700;line-height:23px;text-align:center}
+.pedido{background:var(--noite);color:var(--txe);border-radius:16px;padding:22px;margin-top:20px}
+.pedido h3{color:#fff;margin:0 0 12px}
+.pedido b{color:#fff}
+.pedido li{margin:0 0 8px 20px}
+.pedido li::marker{color:var(--azulc)}
+details{margin-top:14px}
+summary{cursor:pointer;font-weight:600;color:var(--azul)}
+details ul{margin:10px 0 0 20px;font-size:14px}
+footer{margin-top:56px;padding:18px 0 40px;border-top:1px solid var(--linha);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--suave)}
+@media(max-width:700px){
+  body{font-size:16px}
+  .nums{grid-template-columns:1fr 1fr}
+  .nums strong{font-size:28px}
+  .funil>div{grid-template-columns:1fr auto;gap:6px 12px}
+  .funil p{grid-column:1/-1}
+  .empilha thead{display:none}
+  .empilha tr{display:block;padding:10px 0;border-bottom:1px solid var(--linha)}
+  .empilha td{display:block;border:0;padding:2px 0}
+  .empilha td[data-l]::before{content:attr(data-l) ": ";color:var(--suave)}
+  .ideia dl{grid-template-columns:1fr;gap:2px}
+  .ideia dd{margin-bottom:8px}
+}
+</style>
+</head>
+<body>
+
+<div class="faixa">
+  <div class="w">
+    <div class="topo"><img src="logo-branco.svg" alt="T Digital"><span class="selo">Interno · 09/12/2026</span></div>
+    <div class="quem">Colégio Expansão · preparo da primeira conversa</div>
+    <h1>A matrícula 2027 está sem anúncio rodando e a regra de IA mudou em novembro. <em>Dá para chegar ajudando nas duas.</em></h1>
+    <p class="abre">Escola particular de Curitiba desde 1997, duas unidades, do Infantil ao Ensino Médio. A diretora, <b>Liliane</b>, fez pós em IA, quer contratar os anúncios e quer IA para os alunos. A primeira conversa é para <b>entender a escola e ganhar confiança</b>, não para vender.</p>
+    <div class="nums">
+      <div><strong>0</strong><span>anúncios aparecendo</span><small>5 foram criados em novembro</small></div>
+      <div><strong>0</strong><span>avaliações no Google</span><small>unidade do Hauer</small></div>
+      <div><strong>2027</strong><span>prazo da regra de IA</span><small>novembro: política e contratos prontos</small></div>
+      <div><strong>R$ 0</strong><span>IA para o professor</span><small>se a escola tiver Google for Education</small></div>
+    </div>
+  </div>
+</div>
+
+<nav aria-label="Seções"><div class="w">
+  <a href="#resumo">Em 1 minuto</a><a href="#conversa">A conversa</a><a href="#caminho">Onde a escola perde</a><a href="#anuncios">Anúncios</a><a href="#escola">A escola</a><a href="#regra">O que a lei deixa</a><a href="#ideias">Ideias de IA</a><a href="#custo">Custos</a><a href="#falta">O que falta ver</a>
+</div></nav>
+
+<main class="w">
+
+<section id="resumo">
+  <div class="et">Em 1 minuto</div>
+  <h2>Três coisas para ter na cabeça</h2>
+  <ul class="pontos">
+    <li><b>Matrícula.</b> Alguém montou 5 anúncios em novembro e ninguém chegou a ver. A rede Adventista anuncia no mesmo bairro desde 3 de outubro.</li>
+    <li><b>Site e Google.</b> Quem procura a escola acha pouco: sem avaliação, sem preço e orçamento que não pede telefone.</li>
+    <li><b>IA.</b> Desde 11/11 existe uma regra nacional que diz o que pode em cada série. Saber isso já é mostrar valor.</li>
+  </ul>
+  <div class="aviso"><b>Cuidado:</b> contaram que a escola investiu uns R$ 15 mil em campanha sem resultado. Ninguém mediu. Trate como pergunta, nunca como fato, e não diga que ouviu isso.</div>
+</section>
+
+<section id="conversa">
+  <div class="et">A conversa</div>
+  <h2>O que perguntar, o que mostrar e o que deixar para depois</h2>
+  <p>A ordem dos assuntos ainda está em aberto. O que importa é ouvir antes de mostrar ideia.</p>
+
+  <h3>Sobre matrícula e anúncios</h3>
+  <ol class="acoes">
+    <li>Quais séries e qual unidade têm mais vaga sobrando para 2027?</li>
+    <li>Como a família chega hoje (WhatsApp, telefone, visita, Instagram, site de bolsa)? Quem responde e em quanto tempo?</li>
+    <li>A campanha anterior: quando rodou, onde, quanto foi anúncio e quanto foi agência? Ainda têm acesso à conta?</li>
+    <li>Os anúncios de visita de novembro chegaram a rodar? Quem cuida deles hoje?</li>
+    <li>Quantas visitas tiveram em novembro e quantas viraram matrícula?</li>
+  </ol>
+
+  <h3>Sobre IA</h3>
+  <ol class="acoes">
+    <li>O que é hoje a "Educação IA" que aparece no site, no Fundamental I?</li>
+    <li>O que professores e alunos já usam de IA, mesmo por conta própria?</li>
+    <li>A escola tem e-mail Google ou Microsoft? Usam a Sala de Aula do Google?</li>
+    <li>O SAE (material de vocês) já ofereceu alguma ferramenta de IA?</li>
+    <li>Quando você fala em IA para os alunos, o que imagina? Em que série?</li>
+    <li>Que tarefa mais toma tempo da equipe hoje?</li>
+  </ol>
+
+  <h3>O que dá para mostrar na hora</h3>
+  <ul class="pontos">
+    <li>O formulário de orçamento do site, sem campo de telefone.</li>
+    <li>O botão de visita que só vale para o Infantil, e "Rematrícula 2026" ainda no ar.</li>
+    <li>A busca por "Colégio Expansão" trazendo escolas de Fortaleza e de Goiás.</li>
+    <li>O perfil no Google sem avaliação e sem o Ensino Médio.</li>
+    <li>Os diferenciais que a escola tem e não aparecem: robótica, RPG, hackathon, turmas reduzidas.</li>
+  </ul>
+
+  <div class="pedido">
+    <h3>Deixar para depois</h3>
+    <ul>
+      <li><b>Preço de qualquer coisa de IA.</b> Primeiro entender e ganhar confiança.</li>
+      <li><b>Dar aula ou oficina.</b> Formato e preço só quando houver conteúdo.</li>
+      <li><b>Robô de atendimento no WhatsApp.</b> Só depois que o nosso rodar com cliente de verdade.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="caminho">
+  <div class="et">Está funcionando?</div>
+  <h2>Onde a família se perde, da busca até a visita</h2>
+  <div class="funil">
+    <div><h3>Anúncio</h3><span class="st ruim">Parado</span><p>5 anúncios criados em 16 e 26/11 que não aparecem para ninguém.</p></div>
+    <div><h3>Busca no Google</h3><span class="st ruim">Some</span><p>Em 8 buscas, o site da escola não apareceu. "Colégio Expansão" traz escolas de outros estados.</p></div>
+    <div><h3>Perfil no Google</h3><span class="st meio">Fraco</span><p>Sem avaliação, categoria só de Ensino Fundamental e telefone diferente do que está no site.</p></div>
+    <div><h3>Site</h3><span class="st ruim">Perde gente</span><p>Sem preço, orçamento sem telefone, páginas de 2024 e 2026 no ar, sem medição de visitas.</p></div>
+    <div><h3>Visita</h3><span class="st meio">Pela metade</span><p>Agendamento online só para a unidade do Infantil. Nada para o Médio.</p></div>
+    <div><h3>WhatsApp</h3><span class="st falta">Não visto</span><p>Quem responde e quantos viram matrícula, só a escola sabe.</p></div>
+  </div>
+</section>
+
+<section id="anuncios">
+  <div class="et">Anúncios</div>
+  <h2>Foram criados, mas ninguém viu</h2>
+  <p>Os dados da Meta mostram 6 anúncios na página da escola. Na Biblioteca de Anúncios, que mostra o que está rodando, <b>não aparece nenhum</b>. Ao abrir um deles, a Meta responde que o motivo mais comum é <b>nunca ter sido visto</b>. O motivo (cartão, reprovação, pausa) só dá para ver na conta deles.</p>
+  <table class="empilha">
+    <thead><tr><th>Anúncio</th><th>Criado em</th><th>Situação</th></tr></thead>
+    <tbody>
+      <tr><td><b>4 de "Agende sua visita"</b></td><td data-l="Criado">16/11/2026</td><td><span class="st ruim">Não aparece</span></td></tr>
+      <tr><td><b>"Últimas vagas!"</b></td><td data-l="Criado">26/11/2026</td><td><span class="st ruim">Não aparece</span></td></tr>
+      <tr><td><b>"Clique e garanta sua Bolsa!"</b></td><td data-l="Criado">21/11/2024</td><td><span class="st falta">Antigo</span></td></tr>
+    </tbody>
+  </table>
+
+  <h3>Quem disputa as mesmas famílias</h3>
+  <table class="empilha">
+    <thead><tr><th>Escola</th><th>Mensalidade do Fund. I</th><th>Anúncio agora</th></tr></thead>
+    <tbody>
+      <tr><td><b>Adventista Boqueirão</b></td><td data-l="Mensalidade">R$ 1.555</td><td data-l="Anúncio">"Matrículas abertas 2027" desde 3/10</td></tr>
+      <tr><td><b>Nova Betel</b> (Vila Hauer)</td><td data-l="Mensalidade">não achada (Fund. II R$ 1.000)</td><td data-l="Anúncio">nenhum achado</td></tr>
+      <tr><td><b>Sesi, Erasto Gaertner, ESIC</b></td><td data-l="Mensalidade">não achada</td><td data-l="Anúncio">Sesi e ESIC com anúncios, sem saber se são do bairro</td></tr>
+      <tr><td><b>Expansão</b></td><td data-l="Mensalidade">R$ 1.537,80 (R$ 768,90 nos sites de bolsa)</td><td data-l="Anúncio">nenhum aparecendo</td></tr>
+    </tbody>
+  </table>
+  <p class="nota" style="margin-top:10px">Mensalidades tiradas de sites de bolsa, sem o ano letivo confirmado.</p>
+</section>
+
+<section id="escola">
+  <div class="et">A escola</div>
+  <h2>Tem o que mostrar e não mostra</h2>
+  <ul class="pontos">
+    <li><b>Boqueirão:</b> Infantil e Fundamental, rua Isaías Régis de Miranda, 3769.</li>
+    <li><b>Hauer:</b> Fundamental I, II e Médio (o Médio é novo), rua Prof. João Soares Barcelos, 2474.</li>
+    <li><b>Material:</b> apostilado SAE Digital. Extras: esportes, dança, inglês, robótica, RPG, hackathon.</li>
+    <li><b>Campanha 2027:</b> "O futuro é uma escolha. Escolha Expansão." As artes não têm preço, telefone nem convite.</li>
+    <li><b>Instagram:</b> 3.986 seguidores, posts quase todos em vídeo.</li>
+  </ul>
+</section>
+
+<section id="regra">
+  <div class="et">O que a lei deixa</div>
+  <h2>Quanto de IA cabe em cada série</h2>
+  <p>É uma resolução do Conselho Nacional de Educação, de 11/11/2026, que vale para escola particular. A escola tem 12 meses para se adequar.</p>
+  <div class="funil">
+    <div><h3>Infantil</h3><span class="st ruim">Aluno não usa</span><p>Criança não usa IA nem com o professor junto. Só o professor, para planejar.</p></div>
+    <div><h3>Fundamental I</h3><span class="st ruim">Não conversa</span><p>O aluno aprende sobre IA, mas não conversa com chatbot, nem supervisionado.</p></div>
+    <div><h3>Fundamental II</h3><span class="st meio">Com professor</span><p>Só em atividade conduzida pelo professor. Sozinho, não.</p></div>
+    <div><h3>Ensino Médio</h3><span class="st meio">Com cuidado</span><p>Regras gerais. Nota de redação nunca pode sair só da IA, e isso já vale.</p></div>
+    <div><h3>Professor e gestão</h3><span class="st sim">Liberado</span><p>Planejar, adaptar material e escrever comunicados, sempre com uma pessoa revisando. Sem dado de aluno em conta pessoal.</p></div>
+  </div>
+  <div class="aviso"><b>Atenção:</b> o site lista "Educação IA" no Fundamental I. Se hoje o aluno conversa com IA nessa aula, vai precisar mudar. Não sabemos o que é essa aula: perguntar antes de afirmar.</div>
+</section>
+
+<section id="ideias">
+  <div class="et">Ideias de IA</div>
+  <h2>O que dá para fazer, do mais simples ao mais cuidadoso</h2>
+  <div class="caixa"><p><b>A diferença que importa:</b> num estudo com cerca de 1.000 alunos, quem estudou com o ChatGPT comum foi <b>17% pior na prova</b>. Quem usou um tutor que dá dica em vez de resposta ficou <b>igual a quem não usou</b>. A IA tem que fazer o aluno pensar, não entregar pronto.</p></div>
+
+  <h3>Para o professor e a gestão</h3>
+  <div class="cards" id="g1"></div>
+  <h3>Para impressionar os alunos</h3>
+  <div class="cards" id="g2"></div>
+  <h3>Para os pequenos e para a rematrícula</h3>
+  <div class="cards" id="g3"></div>
+</section>
+
+<section id="custo">
+  <div class="et">Custos</div>
+  <h2>A ferramenta pode sair de graça. O que pesa é o tempo</h2>
+  <table class="empilha">
+    <thead><tr><th>Ferramenta</th><th>Para quem</th><th>Quanto custa por ano</th></tr></thead>
+    <tbody>
+      <tr><td><b>Gemini for Education</b></td><td data-l="Para">professor e aluno</td><td data-l="Custo">R$ 0 com Google for Education</td></tr>
+      <tr><td><b>Khanmigo</b></td><td data-l="Para">professor</td><td data-l="Custo">R$ 0 (português a testar)</td></tr>
+      <tr><td><b>Google AI Pro</b> (versão forte)</td><td data-l="Para">professor</td><td data-l="Custo">R$ 1.392 por professor</td></tr>
+      <tr><td><b>Letrus</b> (redação)</td><td data-l="Para">Fund. II e Médio</td><td data-l="Custo">cerca de R$ 100 por aluno (uma reportagem; pedir proposta)</td></tr>
+    </tbody>
+  </table>
+  <p class="nota" style="margin-top:10px">Não sabemos quantos alunos e professores a escola tem. O Google diz que "empresas de ensino com fins lucrativos" não entram no plano gratuito, sem dizer se isso inclui escola comum: confirmar antes de prometer R$ 0. Aqui não entra preço nosso.</p>
+
+  <h3>Antes de colocar IA na mão do aluno, a escola precisa de</h3>
+  <ol class="acoes">
+    <li>Decisão por escrito: qual ferramenta, para quê e em que série.</li>
+    <li>Conta da escola, nunca conta pessoal do aluno.</li>
+    <li>Contrato do fornecedor protegendo os dados.</li>
+    <li>Aviso às famílias e autorização dos pais (o termo é com advogado).</li>
+    <li>Professor treinado e alguém que confere o que a IA produz.</li>
+  </ol>
+</section>
+
+<section id="falta">
+  <div class="et">O que falta ver</div>
+  <h2>Antes da conversa, se der tempo</h2>
+  <ul class="pontos">
+    <li>No celular, em aba anônima, buscar "Colégio Expansão" e "escola particular Boqueirão" e tirar print.</li>
+    <li>Abrir no Maps o perfil da unidade do Boqueirão.</li>
+    <li>Testar se o Khanmigo funciona em português.</li>
+    <li>Perguntar ao ChatGPT "melhor escola particular no Boqueirão, Curitiba" e ver se a escola aparece.</li>
+  </ul>
+  <details>
+    <summary>Fontes</summary>
+    <ul>
+      <li><a href="https://abmes.org.br/arquivos/legislacoes/legislacoes-2026-11-12-369a065e.pdf">Resolução CNE/CP nº 1, de 11/11/2026</a> (texto integral)</li>
+      <li><a href="https://www.escolaexpansao.com.br">Site da escola</a> e <a href="https://www.instagram.com/escolaexpansao/">Instagram</a>, vistos em 08/12</li>
+      <li>Biblioteca de Anúncios e dados da Meta, 08 e 09/12; perfil no Google da unidade do Hauer, 09/12</li>
+      <li><a href="https://ideas.repec.org/a/nas/journl/v122y2025pe2422633122.html">Estudo da PNAS com alunos (2025)</a></li>
+      <li><a href="https://edu.google.com/ai/gemini-for-education/">Gemini for Education</a>, <a href="https://www.letrus.com/">Letrus</a>, <a href="https://blog.khanacademy.org/pt-br/khanmigo-no-brasil">Khanmigo no Brasil</a></li>
+      <li>Mensalidades: Melhor Escola e Quero Bolsa</li>
+    </ul>
+  </details>
+</section>
+
+<footer>T Digital · documento interno, não encaminhar · 09/12/2026</footer>
+</main>
+
+<script>
+{
+const T={s:['sim','Simples'],c:['meio','Pede cuidado'],m:['ruim','Muito cuidado'],n:['ruim','Aluno não usa IA']};
+const G={
+g1:[
+['s','O professor planeja em menos tempo','A IA faz o rascunho do plano de aula, do exercício em três níveis e do critério de correção. O professor revisa.','Num teste na Inglaterra, o planejamento caiu 31%.','Gemini, Khanmigo','R$ 0 a R$ 1.392 por professor ao ano','Dias','Nada de nome de aluno em conta pessoal.'],
+['s','Atividade adaptada para aluno de inclusão','O professor descreve a necessidade, sem nome e sem laudo, e a IA adapta a atividade.','Devolve tempo no que hoje é feito à mão para cada aluno.','Gemini; ver se o SAE tem o assistente próprio','R$ 0 ou a confirmar','Semanas','Com laudo ou diagnóstico do aluno, a regra fica bem mais dura.'],
+['s','Comunicados e secretaria','Rascunho de bilhete, resposta pronta para dúvida comum e resumo de reunião. Uma pessoa envia.','É o que gestores de escola mais fazem com IA hoje.','Gemini','R$ 0','Dias','Robô respondendo pai sozinho precisa se identificar.'],
+['s','Regras de IA da escola, mostradas aos pais','Cada atividade diz quanto de IA o aluno pode usar, e a escola avisa as famílias.','A lei vai exigir. Só 25% das particulares têm algo assim, e pode virar argumento de matrícula.','Escala pronta de 5 níveis','Sem licença','4 a 8 semanas','Termo e contrato são com advogado.']
+],
+g2:[
+['m','Redação que o aluno reescreve (Médio)','O aluno escreve, a IA aponta onde perde nota sem reescrever, ele refaz e o professor dá a nota.','Numa avaliação no Espírito Santo, a nota da redação do ENEM subiu cerca de 17 pontos em 1.000.','Letrus ou um assistente da própria escola','Cerca de R$ 100 por aluno ao ano, ou R$ 0','1 a 2 semanas','O professor lê tudo. Nota nunca sai só da IA. Autorização dos pais.'],
+['c','Tutor que dá dica, não resposta (Fund. II e Médio)','Em sala, o aluno resolve o exercício e a IA só faz perguntas e dá pistas.','É o tutor que não piorou a prova no estudo.','Modo de aprendizado guiado do Gemini','R$ 0','2 a 4 semanas','No Fundamental II, só com o professor conduzindo.'],
+['c','O aluno ensina a IA','A IA faz o papel do colega que errou; o aluno acha o erro e explica até ela "entender".','Quem ensina aprende melhor.','Gemini configurado','R$ 0','1 a 2 semanas','Com professor. É um princípio de aprendizado, sem teste com IA.'],
+['s','Caça ao erro da IA','A IA escreve um texto com erros de propósito e a turma confere fonte por fonte.','Ensina a duvidar e checar, que a própria lei pede.','Qualquer uma, no projetor','R$ 0','Dias','O professor opera.'],
+['c','Clube ou hackathon de IA (Médio)','Os alunos criam um assistente que responde dúvidas sobre a escola.','A escola já faz hackathon. Rende foto, feira e orgulho dos pais.','Gemini','R$ 0','1 bimestre','Sem rosto, voz ou dado de aluno; autorização para divulgar.']
+],
+g3:[
+['n','Fundamental I: entender a IA sem conversar com ela','Brincadeiras sem computador e o professor mostrando no projetor como uma máquina aprende com exemplos.','Ensina o assunto dentro da regra.','Atividades próprias','R$ 0','1 bimestre','O aluno não conversa com chatbot.'],
+['n','Infantil: só o professor','A IA ajuda no planejamento e na acessibilidade, longe da criança.','É o que a regra permite.','As mesmas do professor','R$ 0','Dias','Nada na mão da criança.'],
+['s','Rematrícula sem dar nota ao aluno','Lista de quem não renovou e mensagem escrita com ajuda da IA, enviada por uma pessoa.','Cada aluno que fica pesa no ano inteiro.','Gemini','R$ 0','Dias','Não usar IA para prever quem vai sair da escola.']
+]};
+const L=['Por que vale','Ferramenta','Custo','Prazo','Cuidado'];
+for(const [id,l] of Object.entries(G)){
+  document.getElementById(id).innerHTML=l.map(([t,h,como,...r])=>`<article class="ideia"><header><h4>${h}</h4><span class="st ${T[t][0]}">${T[t][1]}</span></header><p>${como}</p><dl>${r.map((v,i)=>`<dt>${L[i]}</dt><dd>${v}</dd>`).join('')}</dl></article>`).join('');
+}
+}
+</script>
+</body>
+</html>
