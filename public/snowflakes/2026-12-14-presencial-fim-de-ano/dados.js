@@ -17,7 +17,7 @@ window.DADOS = {
     {
      "id": "1-1",
      "titulo": "O plano em 3 semanas",
-     "nota": "A oferta é a de verdade: vaga exclusiva, data que o aluno escolhe, sozinho ou com a equipe. Por isso nenhum post fala em \"últimas vagas\". O podcast entra na semana 2, quando tivermos o link do vídeo. A caixinha de perguntas e os depoimentos são gravados por vocês, no celular.",
+     "nota": "A oferta é a de verdade: vaga exclusiva, data que o aluno escolhe, sozinho ou com a equipe. Por isso nenhum post fala em \"últimas vagas\". O vídeo com o trecho do podcast entra na semana 2. A caixinha de perguntas e os depoimentos são gravados por vocês, no celular.",
      "pergunta": "Quem vai postar: o Snow ou você? E os 2 alunos de dezembro topam gravar 30 segundos contando como foi?",
      "livre": true,
      "slides": [
@@ -314,6 +314,47 @@ window.DADOS = {
        "src": "img/4-1-1.webp",
        "label": "Capa",
        "ia": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "video",
+   "nome": "Vídeo",
+   "titulo": "O vídeo",
+   "sub": "Vertical, para Reels e stories. O trecho do podcast com as fotos do curso.",
+   "itens": [
+    {
+     "id": "5-1",
+     "titulo": "\"O dinossauro da estética automotiva\"",
+     "ordem": "semana 2 do plano · 23 segundos",
+     "nota": "O Alessandro Marcelo fala do Snow no Polivitricast #94, da Future Cast TV, e o vídeo termina chamando para o curso presencial. Ainda sem música.",
+     "escolhas": [
+      {
+       "pergunta": "Para postar, precisamos do ok do Future Cast e da Polivitri para usar o trecho. Vocês conseguem pedir?",
+       "opcoes": [
+        "Sim, pedimos",
+        "Já temos o ok"
+       ]
+      }
+     ],
+     "slides": [
+      {
+       "src": "img/5-1-1.webp",
+       "video": "img/5-1-1.mp4",
+       "label": "Video",
+       "ia": false
+      }
+     ],
+     "textos": [
+      {
+       "resumo": "Ver a legenda",
+       "partes": [
+        {
+         "texto": "O Alessandro Marcelo falou de mim no Polivitricast #94. Se você quer me conhecer pessoalmente e aprender comigo, é aqui no estúdio.\n\nCurso presencial exclusivo, aqui no estúdio em Curitiba. Você escolhe a data e vem sozinho ou com a sua equipe. Comente PRESENCIAL ou me chame no Direct que eu respondo pessoalmente.\n\n#esteticaautomotiva #polimentoautomotivo #cursodepolimento #curitiba"
+        }
+       ]
       }
      ]
     }
