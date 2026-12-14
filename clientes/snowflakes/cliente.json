@@ -1,0 +1,20 @@
+{
+  "nome": "Snowflakes",
+  "marca": "Snowflakes Estética Automotiva",
+  "assinatura": "Snowflakes",
+  "fontes": "family=Ubuntu+Sans:wght@400;500;700;800",
+  "estilo": {
+    "--fundo": "#eef2f8",
+    "--cartao": "#ffffff",
+    "--moldura": "#f4f7fb",
+    "--tinta": "#05070b",
+    "--corpo": "#24303f",
+    "--suave": "#4a5668",
+    "--linha": "#d3dbe6",
+    "--acento": "#0069fd",
+    "--acento-escuro": "#0050c2",
+    "--serif": "\"Ubuntu Sans\", system-ui, sans-serif",
+    "--sans": "\"Ubuntu Sans\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+    "--raio": "10px"
+  }
+}
