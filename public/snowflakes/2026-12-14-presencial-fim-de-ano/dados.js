@@ -78,7 +78,7 @@ window.DADOS = {
    "id": "posts",
    "nome": "Posts",
    "titulo": "Os 5 posts",
-   "sub": "Na ordem de publicar. Fotos da turma de dezembro, só com luz e cor ajustadas.",
+   "sub": "Na ordem de publicar. Fotos da turma de dezembro, só com luz e cor ajustadas. No meio dos carrosséis, cards ilustrados com IA, sem pessoas.",
    "itens": [
     {
      "id": "3-1",
