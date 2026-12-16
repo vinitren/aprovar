@@ -9,20 +9,118 @@ window.DADOS = {
  "previa": false,
  "secoes": [
   {
+   "id": "videos",
+   "nome": "Vídeos",
+   "titulo": "Os vídeos",
+   "sub": "Duas versões, na vertical, para Reels e stories. Assista com som.",
+   "itens": [
+    {
+     "id": "1-1",
+     "titulo": "\"Um dos maiores profissionais do Brasil\"",
+     "etiqueta": "Versão A",
+     "ordem": "29 segundos",
+     "nota": "Abre com o Alessandro Marcelo falando do Snow no Polivitricast #94 e vira para quem quer ser profissional: aprender com o Snow do lado. A fala está editada: saiu uma ressalva que ele faz no meio (\"em certas partes\") e o fim da última frase (\"que eu admirava na época\"). Vale o Snow ouvir o trecho inteiro antes de aprovar.",
+     "escolhas": [
+      {
+       "pergunta": "O Snow ouviu o trecho inteiro e concorda com os cortes?",
+       "url": "https://www.youtube.com/watch?v=CQIB6wV4pYM&t=2235s",
+       "opcoes": [
+        "Concorda",
+        "Quer mudar"
+       ]
+      },
+      {
+       "pergunta": "Para postar, precisamos do ok do Future Cast e da Polivitri para usar o trecho. Vocês conseguem pedir?",
+       "opcoes": [
+        "Sim, pedimos",
+        "Já temos o ok"
+       ]
+      }
+     ],
+     "slides": [
+      {
+       "src": "img/1-1-1.webp",
+       "video": "img/1-1-1.mp4",
+       "label": "Video",
+       "ia": false
+      }
+     ],
+     "textos": [
+      {
+       "resumo": "Ver a legenda",
+       "partes": [
+        {
+         "texto": "O Alessandro Marcelo falou de mim no Polivitricast #94, e falou dos meus vídeos de polimento.\n\nSe você também aprende comigo pelos vídeos e quer ser profissional na estética automotiva, o próximo passo é fazer comigo do seu lado. Lavagem, polimento, inspeção e farol, com a sua mão no carro e certificado no fim.\n\nCurso presencial exclusivo, aqui no estúdio em Curitiba. Você escolhe a data e vem sozinho ou com a sua equipe. Comente PRESENCIAL ou me chame no Direct que eu respondo pessoalmente.\n\n#esteticaautomotiva #polimentoautomotivo #cursodepolimento #curitiba"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1-2",
+     "titulo": "\"Quer ser profissional na estética automotiva?\"",
+     "etiqueta": "Versão B",
+     "ordem": "34 segundos",
+     "nota": "Abre na pergunta, com a politriz em close. O Alessandro entra depois, como prova, e o vídeo mostra as etapas do curso. As imagens do Snow são do canal dele no YouTube. Nas fotos da turma, a IA ajustou só a luz e o fundo.",
+     "escolhas": [
+      {
+       "pergunta": "Podemos usar esses cortes do canal do Snow?",
+       "opcoes": [
+        "Pode usar",
+        "Prefiro trocar algum"
+       ]
+      },
+      {
+       "pergunta": "Os 2 alunos de dezembro autorizam aparecer no vídeo?",
+       "opcoes": [
+        "Já autorizaram",
+        "Vou perguntar"
+       ]
+      },
+      {
+       "pergunta": "Qual versão vai primeiro?",
+       "opcoes": [
+        "Versão A",
+        "Versão B"
+       ]
+      }
+     ],
+     "slides": [
+      {
+       "src": "img/1-2-1.webp",
+       "video": "img/1-2-1.mp4",
+       "label": "Video",
+       "ia": false
+      }
+     ],
+     "textos": [
+      {
+       "resumo": "Ver a legenda",
+       "partes": [
+        {
+         "texto": "Quer ser profissional na estética automotiva?\n\nNo vídeo, eu mostro como se faz. No presencial, eu vejo a sua mão no carro e corrijo na hora: lavagem, polimento, inspeção e farol. No fim, você leva o certificado e a prática de quem fez.\n\nCurso presencial exclusivo, aqui no estúdio em Curitiba. Você escolhe a data e vem sozinho ou com a sua equipe. Comente PRESENCIAL ou me chame no Direct que eu respondo pessoalmente.\n\n#esteticaautomotiva #polimentoautomotivo #cursodepolimento #curitiba"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "plano",
    "nome": "Plano",
    "titulo": "O plano",
    "sub": "3 semanas, de 17/12 a 02/01. Todo post leva ao Direct, com o Snow respondendo.",
    "itens": [
     {
-     "id": "1-1",
+     "id": "2-1",
      "titulo": "O plano em 3 semanas",
      "nota": "Cada post faz um trabalho: explicar o curso, responder ao medo de errar, mostrar que acontece, mostrar o que o aluno passa a oferecer e ajudar a marcar. A oferta é a de verdade: vaga exclusiva, data que o aluno escolhe, sozinho ou com a equipe. Por isso nenhum post fala em \"últimas vagas\". O vídeo com o trecho do podcast entra na semana 2. A caixinha de perguntas e os depoimentos são gravados por vocês, no celular.",
      "pergunta": "Quem vai postar: o Snow ou você? E os 2 alunos de dezembro topam gravar 30 segundos contando como foi?",
      "livre": true,
      "slides": [
       {
-       "src": "img/1-1-1.webp",
+       "src": "img/2-1-1.webp",
        "label": "O plano",
        "ia": false
       }
@@ -37,14 +135,14 @@ window.DADOS = {
    "sub": "O que muda para quem chega pelos posts.",
    "itens": [
     {
-     "id": "2-1",
+     "id": "3-1",
      "titulo": "Bio, link e destaque",
      "nota": "Uma linha nova na bio, o link do WhatsApp com a mensagem pronta e um destaque \"Presencial\" com os stories \"Dia X/4\" que vocês já fizeram em dezembro.",
      "pergunta": "Qual WhatsApp vai no link? E o link da bio pode ser este, ou ele precisa ficar com outra coisa (aí entra como segundo link)?",
      "livre": true,
      "slides": [
       {
-       "src": "img/2-1-1.webp",
+       "src": "img/3-1-1.webp",
        "label": "O que muda no perfil",
        "ia": false
       }
@@ -81,7 +179,7 @@ window.DADOS = {
    "sub": "Na ordem de publicar. Fotos do curso de dezembro, só com luz e cor ajustadas. No meio dos carrosséis, cards ilustrados com IA, sem pessoas.",
    "itens": [
     {
-     "id": "3-1",
+     "id": "4-1",
      "titulo": "Do vídeo para a prática",
      "etiqueta": "Post fixado",
      "ordem": "1 de 5 · quinta, 17/12",
@@ -97,27 +195,27 @@ window.DADOS = {
      ],
      "slides": [
       {
-       "src": "img/3-1-1.webp",
+       "src": "img/4-1-1.webp",
        "label": "1 de 5",
        "ia": false
       },
       {
-       "src": "img/3-1-2.webp",
+       "src": "img/4-1-2.webp",
        "label": "2 de 5",
        "ia": false
       },
       {
-       "src": "img/3-1-3.webp",
+       "src": "img/4-1-3.webp",
        "label": "3 de 5",
        "ia": false
       },
       {
-       "src": "img/3-1-4.webp",
+       "src": "img/4-1-4.webp",
        "label": "4 de 5",
        "ia": false
       },
       {
-       "src": "img/3-1-5.webp",
+       "src": "img/4-1-5.webp",
        "label": "5 de 5",
        "ia": false
       }
@@ -134,28 +232,28 @@ window.DADOS = {
      ]
     },
     {
-     "id": "3-2",
+     "id": "4-2",
      "titulo": "Viu os vídeos e ainda tem medo?",
      "ordem": "2 de 5 · sábado, 19/12",
      "nota": "Para quem já acompanha o Snow e trava na hora de pegar o carro de um cliente. Mostra o que só o presencial dá, sem diminuir os vídeos nem o curso online.",
      "slides": [
       {
-       "src": "img/3-2-1.webp",
+       "src": "img/4-2-1.webp",
        "label": "1 de 4",
        "ia": false
       },
       {
-       "src": "img/3-2-2.webp",
+       "src": "img/4-2-2.webp",
        "label": "2 de 4",
        "ia": false
       },
       {
-       "src": "img/3-2-3.webp",
+       "src": "img/4-2-3.webp",
        "label": "3 de 4",
        "ia": false
       },
       {
-       "src": "img/3-2-4.webp",
+       "src": "img/4-2-4.webp",
        "label": "4 de 4",
        "ia": false
       }
@@ -172,39 +270,39 @@ window.DADOS = {
      ]
     },
     {
-     "id": "3-3",
+     "id": "4-3",
      "titulo": "O que acontece nos 4 dias",
      "ordem": "3 de 5 · terça, 22/12",
      "nota": "Para quem já quer o presencial e pergunta como funciona. A prova é o curso completo de dezembro, da lavagem ao certificado.",
      "pergunta": "A ordem dos módulos está certa? E o que foi o terceiro dia do curso completo?",
      "slides": [
       {
-       "src": "img/3-3-1.webp",
+       "src": "img/4-3-1.webp",
        "label": "1 de 6",
        "ia": false
       },
       {
-       "src": "img/3-3-2.webp",
+       "src": "img/4-3-2.webp",
        "label": "2 de 6",
        "ia": false
       },
       {
-       "src": "img/3-3-3.webp",
+       "src": "img/4-3-3.webp",
        "label": "3 de 6",
        "ia": false
       },
       {
-       "src": "img/3-3-4.webp",
+       "src": "img/4-3-4.webp",
        "label": "4 de 6",
        "ia": false
       },
       {
-       "src": "img/3-3-5.webp",
+       "src": "img/4-3-5.webp",
        "label": "5 de 6",
        "ia": false
       },
       {
-       "src": "img/3-3-6.webp",
+       "src": "img/4-3-6.webp",
        "label": "6 de 6",
        "ia": false
       }
@@ -221,7 +319,7 @@ window.DADOS = {
      ]
     },
     {
-     "id": "3-4",
+     "id": "4-4",
      "titulo": "Quem fez este farol foi o aluno",
      "ordem": "4 de 5 · sábado, 26/12",
      "nota": "Prova de que o aluno consegue: o resultado é de quem aprendeu, com o Snow do lado. As duas fotos são do curso de dezembro.",
@@ -236,22 +334,22 @@ window.DADOS = {
      ],
      "slides": [
       {
-       "src": "img/3-4-1.webp",
+       "src": "img/4-4-1.webp",
        "label": "1 de 4",
        "ia": false
       },
       {
-       "src": "img/3-4-2.webp",
+       "src": "img/4-4-2.webp",
        "label": "2 de 4",
        "ia": false
       },
       {
-       "src": "img/3-4-3.webp",
+       "src": "img/4-4-3.webp",
        "label": "3 de 4",
        "ia": false
       },
       {
-       "src": "img/3-4-4.webp",
+       "src": "img/4-4-4.webp",
        "label": "4 de 4",
        "ia": false
       }
@@ -268,18 +366,18 @@ window.DADOS = {
      ]
     },
     {
-     "id": "3-5",
+     "id": "4-5",
      "titulo": "Vem de outra cidade?",
      "ordem": "5 de 5 · terça, 29/12",
      "nota": "Para quem já quer e adia pela data ou pela viagem: mostra que os dias são combinados antes da passagem.",
      "slides": [
       {
-       "src": "img/3-5-1.webp",
+       "src": "img/4-5-1.webp",
        "label": "1 de 2",
        "ia": false
       },
       {
-       "src": "img/3-5-2.webp",
+       "src": "img/4-5-2.webp",
        "label": "2 de 2",
        "ia": false
       }
@@ -304,7 +402,7 @@ window.DADOS = {
    "sub": "Capa no tom da logo.",
    "itens": [
     {
-     "id": "4-1",
+     "id": "5-1",
      "titulo": "Destaque \"Presencial\"",
      "nota": "A capa é o floco da logo. Dentro, os stories \"Dia X/4\" de dezembro, as respostas da caixinha e os depoimentos.",
      "livre": true,
@@ -319,50 +417,9 @@ window.DADOS = {
      ],
      "slides": [
       {
-       "src": "img/4-1-1.webp",
+       "src": "img/5-1-1.webp",
        "label": "Capa",
        "ia": false
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "video",
-   "nome": "Vídeo",
-   "titulo": "O vídeo",
-   "sub": "Vertical, para Reels e stories. O trecho do podcast com as fotos do curso.",
-   "itens": [
-    {
-     "id": "5-1",
-     "titulo": "\"O dinossauro da estética automotiva\"",
-     "ordem": "semana 2 do plano · 23 segundos",
-     "nota": "O Alessandro Marcelo fala do Snow no Polivitricast #94, da Future Cast TV, e o vídeo termina chamando para o curso presencial. Ainda sem música.",
-     "escolhas": [
-      {
-       "pergunta": "Para postar, precisamos do ok do Future Cast e da Polivitri para usar o trecho. Vocês conseguem pedir?",
-       "opcoes": [
-        "Sim, pedimos",
-        "Já temos o ok"
-       ]
-      }
-     ],
-     "slides": [
-      {
-       "src": "img/5-1-1.webp",
-       "video": "img/5-1-1.mp4",
-       "label": "Video",
-       "ia": false
-      }
-     ],
-     "textos": [
-      {
-       "resumo": "Ver a legenda",
-       "partes": [
-        {
-         "texto": "O Alessandro Marcelo falou de mim no Polivitricast #94. Se você quer me conhecer pessoalmente e aprender comigo, é aqui no estúdio.\n\nCurso presencial exclusivo, aqui no estúdio em Curitiba. Você escolhe a data e vem sozinho ou com a sua equipe. Comente PRESENCIAL ou me chame no Direct que eu respondo pessoalmente.\n\n#esteticaautomotiva #polimentoautomotivo #cursodepolimento #curitiba"
-        }
-       ]
       }
      ]
     }
