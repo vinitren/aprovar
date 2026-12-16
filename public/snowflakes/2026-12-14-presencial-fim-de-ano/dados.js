@@ -12,12 +12,12 @@ window.DADOS = {
    "id": "plano",
    "nome": "Plano",
    "titulo": "O plano",
-   "sub": "3 semanas, de 15/12 a 02/01. Todo post leva ao Direct, com o Snow respondendo.",
+   "sub": "3 semanas, de 17/12 a 02/01. Todo post leva ao Direct, com o Snow respondendo.",
    "itens": [
     {
      "id": "1-1",
      "titulo": "O plano em 3 semanas",
-     "nota": "A oferta é a de verdade: vaga exclusiva, data que o aluno escolhe, sozinho ou com a equipe. Por isso nenhum post fala em \"últimas vagas\". O vídeo com o trecho do podcast entra na semana 2. A caixinha de perguntas e os depoimentos são gravados por vocês, no celular.",
+     "nota": "Cada post faz um trabalho: explicar o curso, responder ao medo de errar, mostrar que acontece, mostrar o que o aluno passa a oferecer e ajudar a marcar. A oferta é a de verdade: vaga exclusiva, data que o aluno escolhe, sozinho ou com a equipe. Por isso nenhum post fala em \"últimas vagas\". O vídeo com o trecho do podcast entra na semana 2. A caixinha de perguntas e os depoimentos são gravados por vocês, no celular.",
      "pergunta": "Quem vai postar: o Snow ou você? E os 2 alunos de dezembro topam gravar 30 segundos contando como foi?",
      "livre": true,
      "slides": [
@@ -68,7 +68,7 @@ window.DADOS = {
       ],
       [
        "Fixado",
-       "o post 1, \"Exclusivo. A data é sua.\""
+       "o post 1, \"Do vídeo para a prática\""
       ]
      ]
     }
@@ -78,15 +78,23 @@ window.DADOS = {
    "id": "posts",
    "nome": "Posts",
    "titulo": "Os 5 posts",
-   "sub": "Na ordem de publicar. Fotos da turma de dezembro, só com luz e cor ajustadas. No meio dos carrosséis, cards ilustrados com IA, sem pessoas.",
+   "sub": "Na ordem de publicar. Fotos do curso de dezembro, só com luz e cor ajustadas. No meio dos carrosséis, cards ilustrados com IA, sem pessoas.",
    "itens": [
     {
      "id": "3-1",
-     "titulo": "Exclusivo. A data é sua.",
+     "titulo": "Do vídeo para a prática",
      "etiqueta": "Post fixado",
-     "ordem": "1 de 5 · segunda, 15/12",
-     "nota": "O post que fica no topo do perfil e responde o que é, para quem e como marcar. Sem preço, como combinado: valores no Direct.",
-     "pergunta": "Os \"27 anos de estética automotiva\" estão certos? No seu perfil de autor na Hotmart aparece 21 anos.",
+     "ordem": "1 de 5 · quinta, 17/12",
+     "nota": "Para quem já conhece o Snow: o presencial é o passo seguinte ao vídeo e ao online. Responde o que é, para quem e como marcar. Sem preço, como combinado: valores no Direct.",
+     "escolhas": [
+      {
+       "pergunta": "Os 2 alunos de dezembro vieram juntos?",
+       "opcoes": [
+        "Vieram juntos",
+        "Cada um veio no seu dia"
+       ]
+      }
+     ],
      "slides": [
       {
        "src": "img/3-1-1.webp",
@@ -119,7 +127,7 @@ window.DADOS = {
        "resumo": "Ver a legenda",
        "partes": [
         {
-         "texto": "Curso presencial em Curitiba. Exclusivo.\n\nNão tem turma com gente que você não conhece. A vaga é sua: você vem sozinho ou traz o seu sócio, a sua equipe. E a data é você quem escolhe.\n\nPolimento ou estética automotiva completa, com certificado, aqui no meu estúdio.\n\nEnsino estética automotiva há 27 anos. Para saber valores e datas, comente PRESENCIAL ou me chame no Direct que eu respondo pessoalmente.\n\n#esteticaautomotiva #polimentoautomotivo #cursodepolimento #curitiba"
+         "texto": "Se você já me assiste no YouTube, o presencial é o passo que o vídeo não dá: fazer comigo do seu lado.\n\nNão tem turma com gente que você não conhece. É só você, ou você com o seu sócio e a sua equipe, aqui no meu estúdio em Curitiba. A data é você quem escolhe.\n\nSão dois cursos, com certificado:\n1. Polimento, da preparação da pintura à proteção\n2. Estética automotiva completa, com lavagem, higienização, polimento e farol\n\nEu vejo o seu trabalho e corrijo na hora, no seu ritmo.\n\nComente PRESENCIAL ou me chame no Direct e me conte qual dos dois cursos faz sentido para você. Eu respondo pessoalmente, com valores e datas.\n\n#esteticaautomotiva #polimentoautomotivo #cursodepolimento #curitiba"
         }
        ]
       }
@@ -127,85 +135,27 @@ window.DADOS = {
     },
     {
      "id": "3-2",
-     "titulo": "4 dias com a mão na máquina",
-     "ordem": "2 de 5 · quarta, 17/12",
-     "nota": "A prova de que o curso acontece: o curso de dezembro, do primeiro dia ao certificado.",
-     "pergunta": "A ordem dos módulos está certa? E o que foi o terceiro dia do curso completo?",
+     "titulo": "Viu os vídeos e ainda tem medo?",
+     "ordem": "2 de 5 · sábado, 19/12",
+     "nota": "Para quem já acompanha o Snow e trava na hora de pegar o carro de um cliente. Mostra o que só o presencial dá, sem diminuir os vídeos nem o curso online.",
      "slides": [
       {
        "src": "img/3-2-1.webp",
-       "label": "1 de 6",
-       "ia": false
-      },
-      {
-       "src": "img/3-2-2.webp",
-       "label": "2 de 6",
-       "ia": false
-      },
-      {
-       "src": "img/3-2-3.webp",
-       "label": "3 de 6",
-       "ia": false
-      },
-      {
-       "src": "img/3-2-4.webp",
-       "label": "4 de 6",
-       "ia": false
-      },
-      {
-       "src": "img/3-2-5.webp",
-       "label": "5 de 6",
-       "ia": false
-      },
-      {
-       "src": "img/3-2-6.webp",
-       "label": "6 de 6",
-       "ia": false
-      }
-     ],
-     "textos": [
-      {
-       "resumo": "Ver a legenda",
-       "partes": [
-        {
-         "texto": "Este mês teve curso presencial aqui no estúdio. Quatro dias do jeito que eu acredito que se aprende: com a mão na máquina e eu do lado.\n\nLavagem e higienização, polimento, inspeção da pintura e farol. No fim, o certificado na mão.\n\nCada aluno aprende no ritmo dele. Quando a mão erra, eu mostro na hora o que corrigir. Isso o vídeo não faz.\n\nCurso presencial exclusivo, aqui no estúdio em Curitiba. Você escolhe a data e vem sozinho ou com a sua equipe. Comente PRESENCIAL ou me chame no Direct que eu respondo pessoalmente.\n\n#esteticaautomotiva #polimentoautomotivo #cursodepolimento #curitiba"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "3-3",
-     "titulo": "Farol: antes e depois",
-     "ordem": "3 de 5 · sexta, 19/12",
-     "nota": "Antes e depois é o que mais prende no feed. As duas fotos são do curso de dezembro.",
-     "escolhas": [
-      {
-       "pergunta": "O farol da foto do antes e o da foto do depois são o mesmo?",
-       "opcoes": [
-        "É o mesmo",
-        "Não, mando o par certo"
-       ]
-      }
-     ],
-     "slides": [
-      {
-       "src": "img/3-3-1.webp",
        "label": "1 de 4",
        "ia": false
       },
       {
-       "src": "img/3-3-2.webp",
+       "src": "img/3-2-2.webp",
        "label": "2 de 4",
        "ia": false
       },
       {
-       "src": "img/3-3-3.webp",
+       "src": "img/3-2-3.webp",
        "label": "3 de 4",
        "ia": false
       },
       {
-       "src": "img/3-3-4.webp",
+       "src": "img/3-2-4.webp",
        "label": "4 de 4",
        "ia": false
       }
@@ -215,7 +165,56 @@ window.DADOS = {
        "resumo": "Ver a legenda",
        "partes": [
         {
-         "texto": "Farol no curso presencial de dezembro: antes e depois.\n\nFita para proteger a pintura, lixa e polimento, com a mão do aluno na máquina e eu do lado. Quem aprende fazendo não esquece.\n\nCurso presencial exclusivo, aqui no estúdio em Curitiba. Você escolhe a data e vem sozinho ou com a sua equipe. Comente PRESENCIAL ou me chame no Direct que eu respondo pessoalmente.\n\n#esteticaautomotiva #polimentoautomotivo #cursodepolimento #curitiba"
+         "texto": "Você já viu os vídeos, já sabe o passo a passo e ainda trava na hora de encostar a politriz no carro de um cliente?\n\nFaz sentido. O vídeo mostra como se faz, mas não vê o que você está fazendo: a pressão, o ângulo, quanto produto, a hora de parar. Coisa pequena que, feita errada, marca a pintura.\n\nNo presencial eu fico do seu lado. Se a mão errou, eu mostro ali e você faz de novo, antes de isso acontecer no carro de um cliente.\n\nCurso exclusivo, no meu estúdio em Curitiba, na data que você escolher.\n\nO que mais trava você hoje no polimento? Escreva aqui nos comentários. Para saber valores e datas, comente PRESENCIAL ou me chame no Direct.\n\n#esteticaautomotiva #polimentoautomotivo #cursodepolimento #curitiba"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "3-3",
+     "titulo": "O que acontece nos 4 dias",
+     "ordem": "3 de 5 · terça, 22/12",
+     "nota": "Para quem já quer o presencial e pergunta como funciona. A prova é o curso completo de dezembro, da lavagem ao certificado.",
+     "pergunta": "A ordem dos módulos está certa? E o que foi o terceiro dia do curso completo?",
+     "slides": [
+      {
+       "src": "img/3-3-1.webp",
+       "label": "1 de 6",
+       "ia": false
+      },
+      {
+       "src": "img/3-3-2.webp",
+       "label": "2 de 6",
+       "ia": false
+      },
+      {
+       "src": "img/3-3-3.webp",
+       "label": "3 de 6",
+       "ia": false
+      },
+      {
+       "src": "img/3-3-4.webp",
+       "label": "4 de 6",
+       "ia": false
+      },
+      {
+       "src": "img/3-3-5.webp",
+       "label": "5 de 6",
+       "ia": false
+      },
+      {
+       "src": "img/3-3-6.webp",
+       "label": "6 de 6",
+       "ia": false
+      }
+     ],
+     "textos": [
+      {
+       "resumo": "Ver a legenda",
+       "partes": [
+        {
+         "texto": "Quem me pergunta como funciona o presencial quer saber o que acontece em cada dia. Foi assim em dezembro, no curso completo:\n\nLavagem e higienização, porque sujeira que fica na pintura vira risco no polimento. Politriz na mão, comigo olhando a pressão e o ângulo. Luz de inspeção, para achar o que o olho não vê. E farol, do fosco ao transparente.\n\nNo fim, o certificado. E, mais importante, a prática de quem fez com as próprias mãos.\n\nO curso é exclusivo: você vem sozinho ou com a sua equipe, na data que escolher.\n\nQual dessas etapas você mais quer fazer comigo do lado? Comente PRESENCIAL e diga qual, ou me chame no Direct. Eu respondo pessoalmente.\n\n#esteticaautomotiva #polimentoautomotivo #cursodepolimento #curitiba"
         }
        ]
       }
@@ -223,9 +222,18 @@ window.DADOS = {
     },
     {
      "id": "3-4",
-     "titulo": "O Snow olha a sua mão",
-     "ordem": "4 de 5 · terça, 23/12",
-     "nota": "O que o presencial dá e o vídeo não dá. Fala do presencial como o passo seguinte, sem diminuir o curso online.",
+     "titulo": "Quem fez este farol foi o aluno",
+     "ordem": "4 de 5 · sábado, 26/12",
+     "nota": "Prova de que o aluno consegue: o resultado é de quem aprendeu, com o Snow do lado. As duas fotos são do curso de dezembro.",
+     "escolhas": [
+      {
+       "pergunta": "O farol da foto do antes e o da foto do depois são o mesmo?",
+       "opcoes": [
+        "É o mesmo",
+        "Não, mando o par certo"
+       ]
+      }
+     ],
      "slides": [
       {
        "src": "img/3-4-1.webp",
@@ -253,7 +261,7 @@ window.DADOS = {
        "resumo": "Ver a legenda",
        "partes": [
         {
-         "texto": "Na turma grande, o professor olha a turma. No exclusivo, eu olho a sua mão.\n\nA pressão na politriz, o ângulo, quanto produto, quando parar. Coisa pequena que, feita errada, marca a pintura do cliente. No presencial, eu vejo o erro antes de ele virar prejuízo.\n\nCurso presencial exclusivo, aqui no estúdio em Curitiba. Você escolhe a data e vem sozinho ou com a sua equipe. Comente PRESENCIAL ou me chame no Direct que eu respondo pessoalmente.\n\n#esteticaautomotiva #polimentoautomotivo #cursodepolimento #curitiba"
+         "texto": "Quem fez este farol foi o aluno, no curso presencial de dezembro.\n\nFita para proteger a pintura, lixa e polimento, comigo do lado em cada etapa. Você já me viu explicar o farol no vídeo. Aqui está o resultado de quem fez com a própria mão.\n\nO farol faz parte do curso completo de estética automotiva, aqui no estúdio em Curitiba. A data é você quem escolhe.\n\nFarol é o que você mais quer aprender? Comente PRESENCIAL ou me chame no Direct que eu respondo pessoalmente.\n\n#esteticaautomotiva #polimentoautomotivo #cursodepolimento #curitiba"
         }
        ]
       }
@@ -261,9 +269,9 @@ window.DADOS = {
     },
     {
      "id": "3-5",
-     "titulo": "Férias? Escolha os seus dias",
-     "ordem": "5 de 5 · segunda, 29/12",
-     "nota": "Janeiro é mês fraco para vocês e é quando muita gente tira férias. Como a data é livre, o convite é usar esses dias.",
+     "titulo": "Vem de outra cidade?",
+     "ordem": "5 de 5 · terça, 29/12",
+     "nota": "Para quem já quer e adia pela data ou pela viagem: mostra que os dias são combinados antes da passagem.",
      "slides": [
       {
        "src": "img/3-5-1.webp",
@@ -281,7 +289,7 @@ window.DADOS = {
        "resumo": "Ver a legenda",
        "partes": [
         {
-         "texto": "Vai tirar férias em janeiro? Dá para usar alguns desses dias para aprender a profissão do jeito certo.\n\nO presencial não tem data fixa. Você escolhe os dias e eu separo a agenda para você.\n\nCurso presencial exclusivo, aqui no estúdio em Curitiba. Você escolhe a data e vem sozinho ou com a sua equipe. Comente PRESENCIAL ou me chame no Direct que eu respondo pessoalmente.\n\n#esteticaautomotiva #polimentoautomotivo #cursodepolimento #curitiba"
+         "texto": "Quase todos os meus alunos vêm de fora de Curitiba. Se for o seu caso, me chame antes de comprar a passagem, que combinamos os dias primeiro.\n\nO presencial não tem data fixa. Você me diz quando pode, eu separo a agenda, e nesses dias o estúdio é só para você ou para a sua equipe. Janeiro costuma ser um bom mês para isso.\n\nComente PRESENCIAL ou me chame no Direct com três informações: de que cidade você vem, quais dias de janeiro servem e se vem sozinho ou com a equipe. Eu respondo pessoalmente.\n\n#esteticaautomotiva #polimentoautomotivo #cursodepolimento #curitiba"
         }
        ]
       }
