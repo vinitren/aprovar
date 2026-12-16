@@ -18,8 +18,8 @@ window.DADOS = {
      "id": "1-1",
      "titulo": "\"Um dos maiores profissionais do Brasil\"",
      "etiqueta": "Versão A",
-     "ordem": "29 segundos",
-     "nota": "Abre com o Alessandro Marcelo falando do Snow no Polivitricast #94 e vira para quem quer ser profissional: aprender com o Snow do lado. A fala está editada: saiu uma ressalva que ele faz no meio (\"em certas partes\") e o fim da última frase (\"que eu admirava na época\"). Vale o Snow ouvir o trecho inteiro antes de aprovar.",
+     "ordem": "31 segundos",
+     "nota": "Abre com o Alessandro Marcelo falando do Snow no Polivitricast #94 e vira para quem quer ser profissional: aprender com o Snow do lado. A fala está editada: saiu uma ressalva que ele faz no meio (\"em certas partes\"). Vale o Snow ouvir o trecho inteiro antes de aprovar.",
      "escolhas": [
       {
        "pergunta": "O Snow ouviu o trecho inteiro e concorda com os cortes?",
