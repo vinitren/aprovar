@@ -3,7 +3,7 @@ window.DADOS = {
  "cliente": "dinamo-kickers",
  "rodada": "2026-11-18-instagram",
  "marca": "Dínamo Kickers F.C.",
- "zap": "5541997128458",
+ "zap": "554187146103",
  "data": "18/11/2026",
  "final": true,
  "previa": true,

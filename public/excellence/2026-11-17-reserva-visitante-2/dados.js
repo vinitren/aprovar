@@ -3,7 +3,7 @@ window.DADOS = {
  "cliente": "excellence",
  "rodada": "2026-11-17-reserva-visitante-2",
  "marca": "Excellence",
- "zap": "5541997128458",
+ "zap": "554187146103",
  "data": "17/11/2026",
  "final": false,
  "secoes": [

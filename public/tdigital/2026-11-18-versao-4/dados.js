@@ -3,7 +3,7 @@ window.DADOS = {
  "cliente": "tdigital",
  "rodada": "2026-11-18-versao-4",
  "marca": "T Digital",
- "zap": "5541997128458",
+ "zap": "554187146103",
  "data": "18/11/2026",
  "final": false,
  "previa": false,
@@ -46,7 +46,7 @@ window.DADOS = {
       ],
       [
        "Link",
-       "https://wa.me/5541997128458?text=Vim%20pelo%20Instagram%20da%20T%20Digital"
+       "https://wa.me/554187146103?text=Vim%20pelo%20Instagram%20da%20T%20Digital"
       ],
       [
        "Título do link",

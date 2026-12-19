@@ -3,7 +3,7 @@ window.DADOS = {
  "cliente": "excellence",
  "rodada": "2026-11-02-holistico-instagram",
  "marca": "Excellence",
- "zap": "5541997128458",
+ "zap": "554187146103",
  "data": "02/11/2026",
  "secoes": [
   {

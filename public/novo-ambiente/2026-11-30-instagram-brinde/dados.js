@@ -3,7 +3,7 @@ window.DADOS = {
  "cliente": "novo-ambiente",
  "rodada": "2026-11-30-instagram-brinde",
  "marca": "Novo Ambiente",
- "zap": "5541997128458",
+ "zap": "554187146103",
  "data": "30/11/2026",
  "final": false,
  "previa": false,

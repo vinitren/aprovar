@@ -3,7 +3,7 @@ window.DADOS = {
  "cliente": "tdigital",
  "rodada": "2026-11-25-repaginada-amostra",
  "marca": "T Digital",
- "zap": "5541997128458",
+ "zap": "554187146103",
  "data": "25/11/2026",
  "final": false,
  "previa": false,

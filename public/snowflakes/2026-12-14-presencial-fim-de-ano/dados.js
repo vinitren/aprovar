@@ -3,7 +3,7 @@ window.DADOS = {
  "cliente": "snowflakes",
  "rodada": "2026-12-14-presencial-fim-de-ano",
  "marca": "Snowflakes Estética Automotiva",
- "zap": "5541997128458",
+ "zap": "554187146103",
  "data": "14/12/2026",
  "final": false,
  "previa": false,
