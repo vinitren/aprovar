@@ -19,7 +19,7 @@ window.DADOS = {
      "titulo": "\"Um dos maiores profissionais do Brasil\"",
      "etiqueta": "Versão A",
      "ordem": "31 segundos",
-     "nota": "**O que mudou:** a fala do Alessandro termina em \"Então ele é um grande profissional\"; o \"que eu admirava na época\" saiu. E a sequência do curso agora é lavagem, polimento e inspeção, sem o farol.",
+     "nota": "O que mudou: a fala do Alessandro termina em \"Então ele é um grande profissional\"; o \"que eu admirava na época\" saiu. E a sequência do curso agora é lavagem, polimento e inspeção, sem o farol.",
      "escolhas": [
       {
        "pergunta": "Para postar, precisamos do ok do Future Cast e da Polivitri para usar o trecho. Vocês conseguem pedir?",
@@ -53,7 +53,7 @@ window.DADOS = {
      "titulo": "\"Quer ser profissional na estética automotiva?\"",
      "etiqueta": "Versão B",
      "ordem": "34 segundos",
-     "nota": "**O que mudou:** o farol saiu da sequência do curso. Agora é lavagem, polimento e inspeção, no mesmo ritmo, com cortes do canal do Snow.",
+     "nota": "O que mudou: o farol saiu da sequência do curso. Agora é lavagem, polimento e inspeção, no mesmo ritmo, com cortes do canal do Snow.",
      "escolhas": [
       {
        "pergunta": "Os 2 alunos de dezembro autorizam aparecer no vídeo?",
@@ -100,7 +100,7 @@ window.DADOS = {
     {
      "id": "2-1",
      "titulo": "O plano em 3 semanas",
-     "nota": "**O que mudou:** na semana 2, o post do farol virou os alunos na politriz, com os dois depoimentos que estavam na pasta. Por isso o depoimento sai da semana 3. O resto continua igual: vaga exclusiva, data que o aluno escolhe, e todo post leva ao Direct.",
+     "nota": "O que mudou: na semana 2, o post do farol virou os alunos na politriz, com os dois depoimentos que estavam na pasta. Por isso o depoimento sai da semana 3. O resto continua igual: vaga exclusiva, data que o aluno escolhe, e todo post leva ao Direct.",
      "pergunta": "Quem vai postar: o Snow ou você?",
      "livre": true,
      "slides": [
@@ -124,7 +124,7 @@ window.DADOS = {
      "titulo": "Do vídeo para a prática",
      "etiqueta": "Post fixado",
      "ordem": "1 de 5",
-     "nota": "**O que mudou:** o curso completo agora é \"lavagem, higienização e polimento\", sem o farol, na tela e na legenda. O fundo da última tela trocou: antes era uma foto do farol, agora são os dois alunos na politriz.",
+     "nota": "O que mudou: o curso completo agora é \"lavagem, higienização e polimento\", sem o farol, na tela e na legenda. O fundo da última tela trocou: antes era uma foto do farol, agora são os dois alunos na politriz.",
      "escolhas": [
       {
        "pergunta": "Os 2 alunos de dezembro vieram juntos?",
@@ -176,7 +176,7 @@ window.DADOS = {
      "id": "3-2",
      "titulo": "Viu os vídeos e ainda tem medo?",
      "ordem": "2 de 5",
-     "nota": "**O que mudou:** só a foto da terceira tela. Antes era o aluno no farol; agora é o aluno na politriz, com o Snow olhando do outro lado do capô.",
+     "nota": "O que mudou: só a foto da terceira tela. Antes era o aluno no farol; agora é o aluno na politriz, com o Snow olhando do outro lado do capô.",
      "slides": [
       {
        "src": "img/3-2-1.webp",
@@ -214,7 +214,7 @@ window.DADOS = {
      "id": "3-3",
      "titulo": "O que acontece nos 4 dias",
      "ordem": "3 de 5",
-     "nota": "**O que mudou:** a tela do farol saiu, e a legenda também não fala mais dele. Ficam lavagem e higienização, polimento, inspeção e o certificado.",
+     "nota": "O que mudou: a tela do farol saiu, e a legenda também não fala mais dele. Ficam lavagem e higienização, polimento, inspeção e o certificado.",
      "pergunta": "A ordem dos módulos está certa? E o que foi o terceiro dia do curso completo?",
      "slides": [
       {
@@ -258,7 +258,7 @@ window.DADOS = {
      "id": "3-4",
      "titulo": "Quem estava na politriz era o aluno",
      "ordem": "4 de 5",
-     "nota": "**Novo, no lugar do farol.** Os dois alunos de dezembro na politriz e o que eles disseram no vídeo de depoimento do fim do curso, palavra por palavra. As fotos saíram desses vídeos, sem nenhum ajuste de IA.",
+     "nota": "Novo, no lugar do farol. Os dois alunos de dezembro na politriz e o que eles disseram no vídeo de depoimento do fim do curso, palavra por palavra. As fotos saíram desses vídeos, sem nenhum ajuste de IA.",
      "escolhas": [
       {
        "pergunta": "Os 2 alunos autorizam usar o depoimento e o rosto deles neste post?",
