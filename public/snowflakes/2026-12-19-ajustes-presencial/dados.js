@@ -4,7 +4,7 @@ window.DADOS = {
  "rodada": "2026-12-19-ajustes-presencial",
  "marca": "Snowflakes Estética Automotiva",
  "zap": "554187146103",
- "data": "19/12/2026",
+ "data": "21/12/2026",
  "final": false,
  "previa": false,
  "secoes": [
@@ -100,7 +100,7 @@ window.DADOS = {
     {
      "id": "2-1",
      "titulo": "O plano em 3 semanas",
-     "nota": "O que mudou: na semana 2, o post do farol virou os alunos na politriz, com os dois depoimentos que estavam na pasta. Por isso o depoimento sai da semana 3. O resto continua igual: vaga exclusiva, data que o aluno escolhe, e todo post leva ao Direct.",
+     "nota": "O que mudou: na semana 2, o post do farol virou os dois Reels de depoimento, com os vídeos que estavam na pasta. Por isso o depoimento sai da semana 3. O resto continua igual: vaga exclusiva, data que o aluno escolhe, e todo post leva ao Direct.",
      "pergunta": "Quem vai postar: o Snow ou você?",
      "livre": true,
      "slides": [
@@ -116,14 +116,14 @@ window.DADOS = {
   {
    "id": "posts",
    "nome": "Posts",
-   "titulo": "Os 5 posts",
-   "sub": "Na ordem de publicar. Fotos do curso de dezembro, só com luz e cor ajustadas. No meio dos carrosséis, cards ilustrados com IA, sem pessoas.",
+   "titulo": "Os posts",
+   "sub": "Na ordem de publicar: três carrosséis e dois Reels. Assista aos Reels com som. Fotos do curso de dezembro, só com luz e cor ajustadas. No meio dos carrosséis, cards ilustrados com IA, sem pessoas.",
    "itens": [
     {
      "id": "3-1",
      "titulo": "Do vídeo para a prática",
      "etiqueta": "Post fixado",
-     "ordem": "1 de 5",
+     "ordem": "1 de 6",
      "nota": "O que mudou: o curso completo agora é \"lavagem, higienização e polimento\", sem o farol, na tela e na legenda. O fundo da última tela trocou: antes era uma foto do farol, agora são os dois alunos na politriz.",
      "escolhas": [
       {
@@ -175,7 +175,7 @@ window.DADOS = {
     {
      "id": "3-2",
      "titulo": "Viu os vídeos e ainda tem medo?",
-     "ordem": "2 de 5",
+     "ordem": "2 de 6",
      "nota": "O que mudou: só a foto da terceira tela. Antes era o aluno no farol; agora é o aluno na politriz, com o Snow olhando do outro lado do capô.",
      "slides": [
       {
@@ -213,7 +213,7 @@ window.DADOS = {
     {
      "id": "3-3",
      "titulo": "O que acontece nos 4 dias",
-     "ordem": "3 de 5",
+     "ordem": "3 de 6",
      "nota": "O que mudou: a tela do farol saiu, e a legenda também não fala mais dele. Ficam lavagem e higienização, polimento, inspeção e o certificado.",
      "pergunta": "A ordem dos módulos está certa? E o que foi o terceiro dia do curso completo?",
      "slides": [
@@ -256,14 +256,16 @@ window.DADOS = {
     },
     {
      "id": "3-4",
-     "titulo": "Quem estava na politriz era o aluno",
-     "ordem": "4 de 5",
-     "nota": "Novo, no lugar do farol. Os dois alunos de dezembro na politriz e o que eles disseram no vídeo de depoimento do fim do curso, palavra por palavra. As fotos saíram desses vídeos, sem nenhum ajuste de IA.",
+     "titulo": "\"Perdi o medo de pegar uma politriz\"",
+     "etiqueta": "Reels",
+     "ordem": "4 de 6 · 22 segundos",
+     "nota": "Novo, no lugar do farol. O depoimento que o aluno gravou no fim do curso, com a voz dele e a legenda na tela. No meio, ele mesmo na politriz e na lavagem, com o Snow do lado. A fala foi só encurtada, nenhuma palavra mudou.",
+     "pergunta": "Qual o @ dele, para marcar no post?",
      "escolhas": [
       {
-       "pergunta": "Os 2 alunos autorizam usar o depoimento e o rosto deles neste post?",
+       "pergunta": "Este aluno autoriza postar o depoimento dele?",
        "opcoes": [
-        "Já autorizaram",
+        "Já autorizou",
         "Vou perguntar"
        ]
       }
@@ -271,22 +273,8 @@ window.DADOS = {
      "slides": [
       {
        "src": "img/3-4-1.webp",
-       "label": "1 de 4",
-       "ia": false
-      },
-      {
-       "src": "img/3-4-2.webp",
-       "label": "2 de 4",
-       "ia": false
-      },
-      {
-       "src": "img/3-4-3.webp",
-       "label": "3 de 4",
-       "ia": false
-      },
-      {
-       "src": "img/3-4-4.webp",
-       "label": "4 de 4",
+       "video": "img/3-4-1.mp4",
+       "label": "Reels",
        "ia": false
       }
      ],
@@ -295,7 +283,49 @@ window.DADOS = {
        "resumo": "Ver a legenda",
        "partes": [
         {
-         "texto": "No curso presencial de dezembro, quem estava na politriz era o aluno. Eu ficava do lado, olhando a pressão e o ângulo.\n\nNo fim dos quatro dias, um deles resumiu assim: \"perdi o medo de pegar uma politriz e fazer polimento\".\n\nO outro lembrou do que muita gente pensa antes de vir, que lavar e polir carro é fácil: \"Não é bem assim. É na prática que a gente aprende.\"\n\nCurso presencial exclusivo, aqui no estúdio em Curitiba. Você escolhe a data e vem sozinho ou com a sua equipe.\n\nO que ainda te dá medo na hora de polir? Comente PRESENCIAL ou me chame no Direct que eu respondo pessoalmente.\n\n#esteticaautomotiva #polimentoautomotivo #cursodepolimento #curitiba"
+         "texto": "\"Perdi o medo de pegar uma politriz.\"\n\nFoi um dos alunos de dezembro que falou isso, no fim dos quatro dias de curso. Ele mesmo conta que não é da área de serviço e que veio aprender com a mente aberta.\n\nÉ para isso que eu fico do lado: olho a pressão e o ângulo, e corrijo na hora.\n\nCurso presencial exclusivo, aqui no estúdio em Curitiba. Você escolhe a data e vem sozinho ou com a sua equipe.\n\nO que ainda te dá medo na hora de polir? Comente PRESENCIAL ou me chame no Direct que eu respondo pessoalmente.\n\n#esteticaautomotiva #polimentoautomotivo #cursodepolimento #curitiba"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "3-5",
+     "titulo": "\"É na prática que a gente aprende\"",
+     "etiqueta": "Reels",
+     "ordem": "5 de 6 · 29 segundos",
+     "nota": "Novo. O depoimento do outro aluno, que responde a quem acha que polir é fácil. Também com a voz dele, só encurtada, e com ele no curso no meio do vídeo. A camiseta dele mostra marcas (AGF Garage, Dub Boyz, Funkyz, Vonixx).",
+     "pergunta": "Qual o @ dele, para marcar no post?",
+     "escolhas": [
+      {
+       "pergunta": "Este aluno autoriza postar o depoimento dele?",
+       "opcoes": [
+        "Já autorizou",
+        "Vou perguntar"
+       ]
+      },
+      {
+       "pergunta": "As marcas da camiseta podem aparecer?",
+       "opcoes": [
+        "Podem",
+        "Melhor não"
+       ]
+      }
+     ],
+     "slides": [
+      {
+       "src": "img/3-5-1.webp",
+       "video": "img/3-5-1.mp4",
+       "label": "Reels",
+       "ia": false
+      }
+     ],
+     "textos": [
+      {
+       "resumo": "Ver a legenda",
+       "partes": [
+        {
+         "texto": "\"Lavar carro é fácil, fazer polimento é fácil, vou comprar uma máquina na internet.\" Você já pensou assim?\n\nEle fez o curso completo comigo em dezembro, quatro dias, e responde no vídeo: não é bem assim. É na prática que a gente aprende.\n\nCurso presencial exclusivo, aqui no estúdio em Curitiba. Você escolhe a data e vem sozinho ou com a sua equipe.\n\nVocê já comprou uma politriz e ela ficou parada? Me conte aqui. Para valores e datas, comente PRESENCIAL ou me chame no Direct que eu respondo pessoalmente.\n\n#esteticaautomotiva #polimentoautomotivo #cursodepolimento #curitiba"
         }
        ]
       }
