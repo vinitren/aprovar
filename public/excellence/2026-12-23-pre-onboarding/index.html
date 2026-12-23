@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Assistente de atendimento · Excellence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+/* Layout: relatório da T Digital (molde de /snowflakes/plano). Trilho de 186px com a etiqueta mono, conteúdo à direita; coluna única abaixo de 880px. Linhas finas, sem sombra, raio 2px. */
+:root {
+  --bg: #E6EEF4; --card: #FFFFFF; --ink: #091E2D; --text: #3C4C57; --muted: #5A6A75;
+  --line: #DCE6EE; --line-strong: #C8D5DF; --accent: #035897; --accent-bar: #2C82B5; --accent-soft: #F1F6FA;
+  --pend: #8A4A12; --pend-soft: #FBF3EA; --on-accent: #FFFFFF;
+  --phone-bg: #0E1A22; --phone-ink: #F2F5F7; --phone-muted: #A9B6BF; --bub-in: #1B2C37; --bub-out: #0B3A57;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #08161F; --card: #10232F; --ink: #E6EEF4; --text: #BFD0DB; --muted: #8FA6B5;
+    --line: #172C3A; --line-strong: #1D3646; --accent: #56A8D8; --accent-bar: #56A8D8; --accent-soft: #04222F;
+    --pend: #F0A56A; --pend-soft: #2A1C10; --on-accent: #04222F;
+    --phone-bg: #050E14; --phone-ink: #E6EEF4; --phone-muted: #8FA6B5; --bub-in: #10232F; --bub-out: #08324C;
+    color-scheme: dark;
+  }
+  .logo path[fill="#091E2D"] { fill: #E6EEF4; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: var(--body); font-size: 16px; line-height: 1.6;
+  padding-block: 0 72px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 1040px; margin: 0 auto; }
+h1, h2, h3 { font-family: var(--display); color: var(--ink); letter-spacing: -0.018em; line-height: 1.1; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(32px, 5.4vw, 52px); font-weight: 800; }
+h2 { font-size: clamp(23px, 3vw, 30px); font-weight: 700; }
+h3 { font-size: 18px; font-weight: 700; }
+p { margin: 0; }
+strong { color: var(--ink); font-weight: 600; }
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.mono { font-family: var(--mono); font-weight: 600; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; }
+.lead { font-size: 18px; max-width: 64ch; }
+.small { font-size: 14px; color: var(--muted); }
+[hidden] { display: none !important; }
+
+/* cabeçalho */
+.top { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding-block: 28px 20px; border-bottom: 1px solid var(--line-strong); }
+.brand { display: flex; align-items: center; color: var(--ink); }
+.brand svg { height: 34px; width: auto; display: block; }
+.top .mono { color: var(--muted); }
+
+.hero { padding-block: 48px 36px; display: grid; gap: 20px; border-bottom: 1px solid var(--line-strong); }
+.hero .mono { color: var(--accent); }
+.status { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border: 1px solid var(--line-strong); border-radius: 2px; background: var(--card); font-size: 13.5px; color: var(--text); }
+.chip.ok::before { content: ""; width: 7px; height: 7px; background: var(--accent); border-radius: 50%; }
+.chip.pend { border-style: dashed; border-color: var(--pend); background: var(--pend-soft); color: var(--pend); }
+
+.toc { display: flex; flex-wrap: wrap; gap: 6px 18px; padding: 14px 0 0; border-top: 1px solid var(--line); margin-top: 4px; }
+.toc a { font-size: 14px; color: var(--text); text-decoration: none; border-bottom: 1px solid var(--line-strong); }
+.toc a span { font-family: var(--mono); font-size: 11px; color: var(--accent); margin-right: 6px; }
+.toc a:hover { color: var(--accent); border-color: var(--accent); }
+
+/* seções */
+.sec { display: grid; grid-template-columns: 186px minmax(0, 1fr); gap: 32px; padding-block: 48px; border-bottom: 1px solid var(--line-strong); scroll-margin-top: 12px; }
+.sec > .rail { padding-top: 6px; color: var(--accent); }
+.sec > .rail .mono { display: block; }
+.sec > .rail .n { font-family: var(--mono); color: var(--muted); font-size: 12px; margin-top: 6px; display: block; }
+.body { display: grid; gap: 22px; min-width: 0; }
+@media (max-width: 880px) { .sec { grid-template-columns: minmax(0, 1fr); gap: 14px; padding-block: 36px; } }
+
+.trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--line); background: var(--card); border-radius: 2px; }
+.trio > div { padding: 20px; display: grid; gap: 6px; align-content: start; }
+.trio > div + div { border-left: 1px solid var(--line); }
+.big { font-family: var(--display); font-weight: 800; font-size: 30px; color: var(--ink); line-height: 1.05; font-variant-numeric: tabular-nums; }
+@media (max-width: 720px) { .trio { grid-template-columns: minmax(0, 1fr); } .trio > div + div { border-left: 0; border-top: 1px solid var(--line); } }
+
+.fact { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 18px; padding-block: 16px; border-bottom: 1px solid var(--line); }
+.fact:first-child { border-top: 1px solid var(--line); }
+.fact .val { font-family: var(--display); font-weight: 800; font-size: 26px; color: var(--ink); line-height: 1.05; font-variant-numeric: tabular-nums; }
+@media (max-width: 520px) { .fact { grid-template-columns: minmax(0, 1fr); gap: 4px; } }
+.src { display: block; font-size: 13px; color: var(--muted); }
+.src::before { content: "Fonte: "; font-family: var(--mono); font-size: 11px; letter-spacing: .06em; }
+
+.note { background: var(--accent-soft); border: 1px solid var(--line); border-left: 3px solid var(--accent-bar); border-radius: 2px; padding: 16px 18px; }
+.note .mono { color: var(--accent); display: block; margin-bottom: 4px; }
+.note.pend { background: var(--pend-soft); border-left-color: var(--pend); }
+.note.pend .mono { color: var(--pend); }
+
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+@media (max-width: 760px) { .two { grid-template-columns: minmax(0, 1fr); } }
+.two h3 { margin-bottom: 10px; }
+.checks { list-style: none; margin: 0; padding: 0; display: grid; border-top: 1px solid var(--line); }
+.checks li { padding: 11px 0 11px 28px; border-bottom: 1px solid var(--line); position: relative; }
+.checks li::before { content: ""; position: absolute; left: 2px; top: 17px; width: 12px; height: 12px; border: 1.5px solid var(--line-strong); border-radius: 2px; }
+.checks.ok li::before { background: var(--accent); border-color: var(--accent); }
+.checks.no li::before { content: "×"; border: 0; width: auto; height: auto; top: 9px; left: 3px; color: var(--pend); font-weight: 700; font-size: 17px; line-height: 1; }
+.checks li small { display: block; color: var(--muted); font-size: 13.5px; }
+
+.timeline { display: grid; border-top: 1px solid var(--line); }
+.timeline > div { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 18px; padding-block: 14px; border-bottom: 1px solid var(--line); }
+.timeline .when { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: .08em; color: var(--accent); text-transform: uppercase; padding-top: 2px; }
+.timeline small { display: block; color: var(--muted); font-size: 14px; }
+@media (max-width: 560px) { .timeline > div { grid-template-columns: minmax(0, 1fr); gap: 2px; } }
+
+/* conversa de exemplo */
+.demo { display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: 28px; align-items: start; }
+@media (max-width: 820px) { .demo { grid-template-columns: minmax(0, 1fr); } }
+.phone { background: var(--phone-bg); color: var(--phone-ink); border-radius: 2px; padding: 0 0 14px; overflow: hidden; }
+.phone .bar { display: flex; justify-content: space-between; align-items: center; padding: 12px 14px; border-bottom: 1px solid rgba(255,255,255,.08); }
+.phone .bar b { font-size: 14.5px; font-weight: 600; }
+.phone .bar span { font-family: var(--mono); font-size: 10.5px; letter-spacing: .12em; color: var(--phone-muted); text-transform: uppercase; }
+.msgs { display: grid; gap: 6px; padding: 14px 12px 0; }
+.b { max-width: 86%; padding: 8px 11px; border-radius: 2px; font-size: 14.5px; line-height: 1.42; position: relative; }
+.b.in { background: var(--bub-in); justify-self: start; }
+.b.out { background: var(--bub-out); justify-self: end; }
+.b .tag { display: block; font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--phone-muted); margin-bottom: 3px; }
+.b.audio .wave { display: flex; align-items: center; gap: 8px; }
+.b.audio .wave i { flex: 1; height: 18px; background: repeating-linear-gradient(90deg, var(--phone-muted) 0 2px, transparent 2px 5px); opacity: .55; mask: linear-gradient(90deg, #000 0 100%); }
+.b.audio .wave em { font-style: normal; font-family: var(--mono); font-size: 11px; color: var(--phone-muted); }
+.b.audio p { font-size: 13px; color: var(--phone-muted); margin-top: 6px; font-style: italic; }
+.b.foto .img { width: 180px; max-width: 100%; height: 110px; border-radius: 2px; background: linear-gradient(160deg, #6f7f5a 0%, #a5976f 55%, #d8c9a3 100%); margin-bottom: 6px; display: flex; align-items: flex-end; padding: 6px; }
+.b.foto .img span { font-family: var(--mono); font-size: 9.5px; letter-spacing: .1em; color: #fff; text-transform: uppercase; background: rgba(0,0,0,.35); padding: 2px 5px; }
+.sys { justify-self: center; text-align: center; font-size: 12.5px; color: var(--phone-ink); background: rgba(86,168,216,.16); border: 1px dashed rgba(86,168,216,.55); padding: 7px 11px; border-radius: 2px; margin-top: 6px; max-width: 92%; }
+.sys .tag { display: block; font-family: var(--mono); font-size: 9.5px; letter-spacing: .12em; text-transform: uppercase; color: #56A8D8; margin-bottom: 2px; }
+.day { justify-self: center; font-family: var(--mono); font-size: 10px; letter-spacing: .12em; color: var(--phone-muted); text-transform: uppercase; padding: 4px 0; }
+.ann { display: grid; border-top: 1px solid var(--line); counter-reset: a; }
+.ann li { list-style: none; counter-increment: a; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 10px; padding-block: 12px; border-bottom: 1px solid var(--line); }
+.ann li::before { content: counter(a, decimal-leading-zero); font-family: var(--mono); font-size: 12px; color: var(--accent); padding-top: 3px; }
+.ann li small { display: block; color: var(--muted); font-size: 14px; }
+.ann { margin: 0; padding: 0; }
+
+.resumo { background: var(--card); border: 1px solid var(--line-strong); border-radius: 2px; }
+.resumo .head { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.resumo .head .mono { color: var(--accent); }
+.resumo dl { margin: 0; display: grid; grid-template-columns: 200px minmax(0, 1fr); }
+.resumo dt, .resumo dd { margin: 0; padding: 9px 16px; border-bottom: 1px solid var(--line); font-size: 14.5px; }
+.resumo dt { color: var(--muted); }
+.resumo dd { color: var(--ink); }
+.resumo dd.np { color: var(--muted); font-style: italic; }
+.resumo dl > :nth-last-child(-n+2) { border-bottom: 0; }
+@media (max-width: 560px) { .resumo dl { grid-template-columns: minmax(0, 1fr); } .resumo dt { border-bottom: 0; padding-bottom: 0; font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; } }
+
+/* o caminho */
+.flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line); background: var(--card); border-radius: 2px; }
+.flow > div { padding: 18px 16px; display: grid; gap: 6px; align-content: start; position: relative; }
+.flow > div + div { border-left: 1px solid var(--line); }
+.flow > div + div::before { content: ""; position: absolute; left: -7px; top: 26px; width: 12px; height: 12px; background: var(--card); border-top: 1px solid var(--accent); border-right: 1px solid var(--accent); transform: rotate(45deg); }
+.flow .step { font-family: var(--mono); font-size: 11px; letter-spacing: .12em; color: var(--accent); text-transform: uppercase; }
+.flow h3 { font-size: 17px; }
+.flow p { font-size: 14.5px; }
+@media (max-width: 820px) {
+  .flow { grid-template-columns: minmax(0, 1fr); }
+  .flow > div + div { border-left: 0; border-top: 1px solid var(--line); }
+  .flow > div + div::before { left: 22px; top: -7px; transform: rotate(135deg); }
+}
+.split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: 2px; background: var(--card); }
+.split > div { padding: 16px 18px; display: grid; gap: 4px; align-content: start; }
+.split > div:nth-child(even) { border-left: 1px solid var(--line); }
+.split > div:nth-child(n+3) { border-top: 1px solid var(--line); }
+.split .mono { color: var(--accent); }
+@media (max-width: 720px) { .split { grid-template-columns: minmax(0, 1fr); } .split > div:nth-child(even) { border-left: 0; } .split > div + div { border-top: 1px solid var(--line); } }
+
+/* retornos */
+.ret { display: grid; border-top: 1px solid var(--line); }
+.ret > details { border-bottom: 1px solid var(--line); }
+.ret summary { display: grid; grid-template-columns: 92px minmax(0, 1fr) auto; gap: 14px; align-items: baseline; padding-block: 13px; cursor: pointer; list-style: none; }
+.ret summary::-webkit-details-marker { display: none; }
+.ret summary .when { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: .08em; color: var(--accent); text-transform: uppercase; }
+.ret summary .open { font-family: var(--mono); font-size: 11px; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
+.ret details[open] summary .open::after { content: " ▴"; }
+.ret summary .open::after { content: " ▾"; }
+.ret .txt { margin: 0 0 14px 106px; padding: 12px 14px; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 2px; font-size: 14.5px; white-space: pre-line; }
+.ret .txt .btns { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; white-space: normal; }
+.ret .txt .btns span { font-size: 12.5px; border: 1px solid var(--line-strong); background: var(--card); padding: 3px 9px; border-radius: 2px; color: var(--accent); }
+.ret .txt .falta { display: block; margin-top: 10px; font-size: 13px; color: var(--pend); white-space: normal; }
+@media (max-width: 560px) { .ret summary { grid-template-columns: 70px minmax(0, 1fr); } .ret summary .open { display: none; } .ret .txt { margin-left: 0; } }
+
+/* testes */
+.lote { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: 2px; background: var(--card); }
+.lote > div { padding: 16px; display: grid; gap: 4px; align-content: start; }
+.lote > div + div { border-left: 1px solid var(--line); }
+@media (max-width: 720px) { .lote { grid-template-columns: repeat(2, minmax(0, 1fr)); } .lote > div:nth-child(3) { border-left: 0; } .lote > div:nth-child(n+3) { border-top: 1px solid var(--line); } }
+table.t { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); font-size: 14.5px; font-variant-numeric: tabular-nums; }
+table.t th, table.t td { padding: 10px 14px; border-bottom: 1px solid var(--line); text-align: left; }
+table.t th { font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+table.t td.n { text-align: right; }
+table.t th.n { text-align: right; }
+table.t tr:last-child td { border-bottom: 0; }
+table.t tr.hl td { color: var(--ink); font-weight: 600; background: var(--accent-soft); }
+.tw { overflow-x: auto; }
+.cats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--line); }
+.cats > div { padding: 12px 16px 12px 0; border-bottom: 1px solid var(--line); }
+.cats > div:nth-child(even) { padding-left: 16px; border-left: 1px solid var(--line); }
+.cats b { display: block; font-size: 15px; color: var(--ink); }
+.cats span { font-size: 14px; color: var(--muted); }
+@media (max-width: 640px) { .cats { grid-template-columns: minmax(0, 1fr); } .cats > div:nth-child(even) { padding-left: 0; border-left: 0; } }
+.fix { display: grid; border-top: 1px solid var(--line); }
+.fix > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; padding-block: 12px; border-bottom: 1px solid var(--line); font-size: 14.5px; }
+.fix .antes::before, .fix .agora::before { display: block; font-family: var(--mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 2px; }
+.fix .antes::before { content: "O que aconteceu no teste"; color: var(--pend); }
+.fix .agora::before { content: "Como está agora"; color: var(--accent); }
+.fix .agora { color: var(--ink); }
+@media (max-width: 620px) { .fix > div { grid-template-columns: minmax(0, 1fr); gap: 8px; } }
+
+/* perguntas */
+.form { display: grid; gap: 26px; }
+.form fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 0; border-top: 1px solid var(--line); }
+.form legend { font-family: var(--mono); font-weight: 600; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); padding: 0 0 10px; }
+.q { display: grid; gap: 8px; padding-block: 14px; border-bottom: 1px solid var(--line); }
+.q label { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 10px; }
+.q label .num { font-family: var(--mono); font-size: 12px; color: var(--accent); padding-top: 3px; }
+.q label small { display: block; color: var(--muted); font-size: 13.5px; }
+.q textarea { margin-left: 44px; width: calc(100% - 44px); min-height: 64px; resize: vertical; font: 15px/1.5 var(--body); color: var(--ink); background: var(--card); border: 1px solid var(--line-strong); border-radius: 2px; padding: 10px 12px; }
+.q textarea::placeholder { color: var(--muted); }
+@media (max-width: 520px) { .q textarea { margin-left: 0; width: 100%; } }
+.send { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--accent); color: var(--on-accent); font: 600 16px var(--body); padding: 13px 22px; border-radius: 2px; text-decoration: none; min-height: 48px; border: 0; cursor: pointer; }
+.btn:hover { filter: brightness(1.08); }
+#cont { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; color: var(--muted); }
+
+.end { padding-block: 40px 0; display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; align-items: end; }
+.end .mono { color: var(--muted); }
+
+/* v2 23/12: página enxuta */
+.flow.f3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 820px) { .flow.f3 { grid-template-columns: minmax(0, 1fr); } }
+.lanes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--line); background: var(--card); border-radius: 2px; }
+.lanes > div { padding: 18px 16px; display: grid; gap: 8px; align-content: start; }
+.lanes > div + div { border-left: 1px solid var(--line); }
+.lanes .step { font-family: var(--mono); font-size: 11px; letter-spacing: .12em; color: var(--accent); text-transform: uppercase; }
+.lanes h3 { font-size: 17px; }
+.lanes > div:nth-child(2) { background: var(--accent-soft); }
+@media (max-width: 820px) { .lanes { grid-template-columns: minmax(0, 1fr); } .lanes > div + div { border-left: 0; border-top: 1px solid var(--line); } }
+.ret summary { grid-template-columns: 62px minmax(0, 1fr); gap: 10px; padding-block: 10px; font-size: 14.5px; }
+.ret summary::after { content: none; }
+.ret .txt { margin: 0 0 12px 0; font-size: 14px; }
+.demo { grid-template-columns: minmax(0, 360px) minmax(0, 1fr); }
+@media (min-width: 821px) { .flow > div + div::before { top: 50%; margin-top: -6px; } }
+</style>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="brand"><svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 5191 1458" role="img" aria-label="T Digital"><g><path d="M 0 490 L 0 290 C 0 120 120 0 300 0 L 1400 0 L 1400 490 L 1110 490 C 1050 490 1000 505 960 530 C 1010 470 1050 420 1090 375 C 1160 295 1215 220 1195 165 C 1175 115 1110 115 1040 140 C 860 200 700 290 560 365 C 420 440 330 490 190 490 Z" fill="#091E2D"/><path d="M 960 530 C 915 590 888 650 886 740 L 885 1400 L 610 1400 C 500 1400 430 1330 430 1230 C 430 1120 490 1020 560 920 C 680 750 820 620 960 530 Z" fill="#091E2D"/><path d="M 1070 212 C 1110 205 1120 250 1095 290 C 1040 390 920 480 800 590 C 650 730 520 870 415 1095 C 412 950 410 800 415 720 C 420 600 470 520 560 450 C 700 340 930 240 1070 212 Z" fill="#56A8D8"/></g><path d="M2128.93 1131.20L1898.96 1131.20L1898.96 954.80L2122.40 954.80Q2172.05 954.80 2214.52 933.89Q2256.99 912.99 2283.12 858.76Q2309.25 804.53 2309.25 702.61Q2309.25 629.44 2294.88 579.79Q2280.51 530.13 2253.72 500.73Q2226.93 471.33 2188.39 458.27Q2149.84 445.20 2100.19 445.20L1898.96 445.20L1898.96 268.80L2091.04 268.80Q2243.92 268.80 2340.61 319.76Q2437.31 370.72 2483.04 465.45Q2528.77 560.19 2528.77 692.16Q2528.77 794.08 2505.91 868.56Q2483.04 943.04 2442.53 994Q2402.03 1044.96 2351.07 1075.01Q2300.11 1105.07 2242.61 1118.13Q2185.12 1131.20 2128.93 1131.20M2013.95 1131.20L1802.27 1131.20L1802.27 268.80L2013.95 268.80M2787.49 1131.20L2575.81 1131.20L2575.81 441.28L2787.49 441.28L2787.49 1131.20M2680.35 391.63Q2620.24 391.63 2588.23 366.15Q2556.21 340.67 2556.21 292.32Q2556.21 242.67 2588.23 217.19Q2620.24 191.71 2680.35 191.71Q2741.76 191.71 2773.77 217.84Q2805.79 243.97 2805.79 292.32Q2805.79 339.36 2773.77 365.49Q2741.76 391.63 2680.35 391.63M3122 1337.65Q3005.71 1337.65 2937.76 1319.36Q2869.81 1301.07 2841.07 1269.05Q2812.32 1237.04 2812.32 1195.23Q2812.32 1137.73 2858.05 1103.11Q2903.79 1068.48 2991.33 1055.41L2991.33 1048.88Q2924.69 1048.88 2886.80 1026.01Q2848.91 1003.15 2848.91 962.64Q2848.91 924.75 2883.53 894.69Q2918.16 864.64 2996.56 864.64L2996.56 855.49Q2926 838.51 2884.19 790.16Q2842.37 741.81 2842.37 664.72Q2842.37 596.77 2877 547.12Q2911.63 497.47 2978.27 469.37Q3044.91 441.28 3140.29 441.28L3483.95 441.28L3483.95 603.31L3247.44 573.25L3247.44 583.71Q3355.89 598.08 3394.44 632.71Q3432.99 667.33 3432.99 715.68Q3432.99 764.03 3403.59 801.92Q3374.19 839.81 3312.77 861.37Q3251.36 882.93 3157.28 882.93Q3128.53 882.93 3099.13 880.32Q3069.73 877.71 3048.83 872.48Q3026.61 881.63 3014.20 891.43Q3001.79 901.23 3001.79 911.68Q3001.79 918.21 3007.01 921.48Q3012.24 924.75 3022.04 926.05Q3031.84 927.36 3044.91 927.36L3253.97 927.36Q3281.41 927.36 3322.57 930.63Q3363.73 933.89 3404.89 950.23Q3446.05 966.56 3473.49 1004.45Q3500.93 1042.35 3500.93 1111.60Q3500.93 1190 3459.77 1239.65Q3418.61 1289.31 3334.99 1313.48Q3251.36 1337.65 3122 1337.65M3122 1152.11Q3209.55 1152.11 3251.36 1146.23Q3293.17 1140.35 3306.24 1129.89Q3319.31 1119.44 3319.31 1106.37Q3319.31 1088.08 3308.85 1077.63Q3298.40 1067.17 3282.72 1062.60Q3267.04 1058.03 3252.01 1057.37Q3236.99 1056.72 3227.84 1056.72L3051.44 1056.72Q3009.63 1071.09 2994.60 1083.51Q2979.57 1095.92 2979.57 1111.60Q2979.57 1129.89 2997.21 1138.39Q3014.85 1146.88 3046.87 1149.49Q3078.88 1152.11 3122 1152.11M3144.21 767.95Q3186.03 767.95 3208.89 741.81Q3231.76 715.68 3231.76 669.95Q3231.76 624.21 3208.24 596.12Q3184.72 568.03 3142.91 568.03Q3102.40 568.03 3078.23 596.12Q3054.05 624.21 3054.05 669.95Q3054.05 700 3064.51 722.21Q3074.96 744.43 3095.21 756.19Q3115.47 767.95 3144.21 767.95M3745.28 1131.20L3533.60 1131.20L3533.60 441.28L3745.28 441.28L3745.28 1131.20M3638.13 391.63Q3578.03 391.63 3546.01 366.15Q3514 340.67 3514 292.32Q3514 242.67 3546.01 217.19Q3578.03 191.71 3638.13 191.71Q3699.55 191.71 3731.56 217.84Q3763.57 243.97 3763.57 292.32Q3763.57 339.36 3731.56 365.49Q3699.55 391.63 3638.13 391.63M4082.40 1146.88Q3960.88 1146.88 3901.43 1084.81Q3841.97 1022.75 3841.97 892.08L3841.97 605.92L3766.19 605.92L3766.19 472.64L3770.11 472.64Q3851.12 462.19 3885.09 418.41Q3919.07 374.64 3926.91 285.79L3926.91 283.17L4051.04 283.17L4051.04 441.28L4209.15 441.28L4209.15 611.15L4051.04 611.15L4051.04 872.48Q4051.04 922.13 4075.21 943.04Q4099.39 963.95 4134.67 963.95Q4152.96 963.95 4172.56 958.72Q4192.16 953.49 4209.15 944.35L4209.15 1128.59Q4168.64 1140.35 4137.28 1143.61Q4105.92 1146.88 4082.40 1146.88M4436.51 1149.49Q4384.24 1149.49 4337.20 1131.20Q4290.16 1112.91 4260.11 1071.75Q4230.05 1030.59 4230.05 961.33Q4230.05 897.31 4254.88 857.45Q4279.71 817.60 4321.52 793.43Q4363.33 769.25 4412.99 756.84Q4462.64 744.43 4510.99 735.28Q4578.93 722.21 4612.91 714.37Q4646.88 706.53 4659.29 696.08Q4671.71 685.63 4671.71 667.33Q4671.71 629.44 4643.61 609.84Q4615.52 590.24 4569.79 590.24Q4541.04 590.24 4512.29 600.69Q4483.55 611.15 4465.25 637.93Q4446.96 664.72 4448.27 714.37L4260.11 701.31Q4257.49 618.99 4284.93 564.76Q4312.37 510.53 4360.07 479.83Q4407.76 449.12 4464.60 436.05Q4521.44 422.99 4577.63 422.99Q4680.85 422.99 4747.49 461.53Q4814.13 500.08 4846.15 572.60Q4878.16 645.12 4878.16 748.35L4878.16 871.17Q4878.16 914.29 4878.16 958.07Q4878.16 1001.84 4878.16 1044.96Q4878.16 1088.08 4878.16 1131.20L4695.23 1131.20Q4695.23 1084.16 4695.23 1035.81Q4695.23 987.47 4695.23 933.89L4687.39 933.89Q4682.16 992.69 4648.84 1041.69Q4615.52 1090.69 4561.29 1120.09Q4507.07 1149.49 4436.51 1149.49M4524.05 995.31Q4546.27 995.31 4571.75 986.81Q4597.23 978.32 4620.09 958.72Q4642.96 939.12 4657.33 904.49Q4671.71 869.87 4671.71 818.91L4671.71 787.55L4706.99 783.63Q4696.53 800.61 4672.36 811.07Q4648.19 821.52 4618.13 827.40Q4588.08 833.28 4557.37 839.16Q4526.67 845.04 4500.53 854.84Q4474.40 864.64 4458.07 880.97Q4441.73 897.31 4441.73 926.05Q4441.73 960.03 4465.91 977.67Q4490.08 995.31 4524.05 995.31M5143.41 1131.20L4931.73 1131.20L4931.73 216.53L5143.41 216.53" fill="#091E2D"/></svg></div>
+    <span class="mono">Excellence · produtora · 23/12/2026</span>
+  </header>
+
+  <section class="hero">
+    <span class="mono">Antes de ligar · o assistente de atendimento</span>
+    <h1>Todo casal recebido na hora, e entregue para você pronto para a proposta</h1>
+    <p class="lead">O assistente atende o WhatsApp de atendimento a qualquer hora, entende o evento que o casal sonha e passa a conversa para você com tudo anotado. A proposta e o fechamento continuam com você.</p>
+    <div class="status">
+      <span class="chip ok">Testado em 45 conversas</span>
+      <span class="chip ok">O WhatsApp continua no celular</span>
+      <span class="chip ok">Começa no automático, com revisão diária</span>
+      <span class="chip pend">Falta: as fotos de casamento</span>
+    </div>
+    <nav class="toc" aria-label="Nesta página">
+      <a href="#funciona"><span>01</span>Como funciona</a>
+      <a href="#conversa"><span>02</span>Como ele conversa</a>
+      <a href="#acesso"><span>03</span>O que você vê</a>
+      <a href="#voce"><span>04</span>O que você faz</a>
+      <a href="#retornos"><span>05</span>Os retornos</a>
+      <a href="#testes"><span>06</span>Os testes</a>
+      <a href="#fotos"><span>07</span>As fotos</a>
+    </nav>
+  </section>
+
+  <!-- 01 funciona -->
+  <section class="sec" id="funciona">
+    <div class="rail"><span class="mono">Como funciona</span><span class="n">01</span></div>
+    <div class="body">
+      <h2>Ele sabe o que vocês ensinaram, conversa e passa para você</h2>
+      <div class="flow f3">
+        <div><span class="step">O que ele sabe</span><p>O pacote, o cardápio, o que está incluso, como a proposta é personalizada, o pagamento até 30 dias antes e as perguntas que os casais mais fazem. Tudo tirado das suas conversas e dos seus áudios.</p></div>
+        <div><span class="step">Como conduz</span><p>Responde primeiro ao que o casal trouxe, uma pergunta por mensagem, frases curtas e sempre em nome da produtora. Valor, só se insistirem, e só a média por convidado.</p></div>
+        <div><span class="step">Quando passa</span><p>Com nomes, data, convidados e espaço na mão, ou quando pedem a proposta. E na hora, se for assunto seu: data livre, desconto, evento a menos de 6 meses, só cerimonial, cardápio especial.</p></div>
+      </div>
+      <div class="note"><span class="mono">Ele nunca</span>Confirma data, dá desconto, faz conta de parcela, se passa por você, promete o que não existe, pede dado de contrato ou manda mensagem para quem pediu para parar. Antes de sair, toda resposta passa por uma conferência que corta isso.</div>
+    </div>
+  </section>
+
+  <!-- 02 conversa -->
+  <section class="sec" id="conversa">
+    <div class="rail"><span class="mono">Na prática</span><span class="n">02</span></div>
+    <div class="body">
+      <h2>Uma conversa, do anúncio até você</h2>
+      <p class="small">Casal fictício, no jeito em que o assistente responde hoje.</p>
+      <div class="demo">
+        <div class="phone" role="img" aria-label="Conversa de exemplo no WhatsApp entre um casal e o assistente da Excellence">
+          <div class="bar"><b>Excellence Eventos</b><span>Atendimento</span></div>
+          <div class="msgs">
+            <span class="day">Sábado · 23:40</span>
+            <div class="b out">Vi o anúncio e quero saber o valor do meu casamento</div>
+            <div class="b in"><span class="tag">Assistente</span>O valor depende do que vocês sonham, porque cada proposta é personalizada. Somos a produtora: buffet, decoração e cerimonial, e o espaço é à parte.</div>
+            <div class="b in">Para quando é o casamento?</div>
+            <div class="b out audio"><div class="wave"><i></i><em>0:21</em></div><p>"Aqui é o Rafael. Eu e a Camila casamos em setembro de 2027, umas 120 pessoas, em Curitiba. Ainda sem lugar."</p></div>
+            <div class="b in">Como vocês imaginam o dia? Se tiverem fotos de inspiração, podem mandar por aqui.</div>
+            <div class="b out foto"><div class="img"><span>Foto de inspiração</span></div>Desse estilo, rústico, ao ar livre. Mais ou menos quanto fica?</div>
+            <div class="b in">Em média, R$ 230 por convidado, sem o espaço, e a proposta é montada com o que vocês desejam.</div>
+            <div class="b out">Pode mandar a proposta?</div>
+            <div class="sys"><span class="tag">Mensagem do sistema, na passagem</span>A Valerya continua a conversa com vocês por aqui.</div>
+          </div>
+        </div>
+        <div>
+          <div class="resumo">
+            <div class="head"><span class="mono">O resumo que chega para você</span></div>
+            <dl>
+              <dt>Nomes</dt><dd>Rafael e Camila</dd>
+              <dt>Data</dt><dd>Setembro de 2027</dd>
+              <dt>Convidados</dt><dd>Umas 120 pessoas</dd>
+              <dt>Cidade e espaço</dt><dd>Curitiba, ainda sem espaço</dd>
+              <dt>Como imaginam o dia</dt><dd>Rústico, ao ar livre (1 foto)</dd>
+              <dt>O que mais pesa</dt><dd class="np">não perguntado</dd>
+              <dt>Dúvidas</dt><dd>Pediram a proposta; já sabem a média por convidado</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 acesso -->
+  <section class="sec" id="acesso">
+    <div class="rail"><span class="mono">O que você vê</span><span class="n">03</span></div>
+    <div class="body">
+      <h2>Três lugares, e só o primeiro é obrigatório</h2>
+      <div class="flow f3">
+        <div><span class="step">No celular · WhatsApp Business</span><h3>Igual a hoje</h3><p>Todas as conversas chegam ali, inclusive as que o assistente responde. Você continua respondendo por ali.</p></div>
+        <div><span class="step">No celular · app do sistema</span><h3>Avisos e um toque</h3><p>Instalado pelo navegador, sem loja. Avisa quando um casal é passado para você, mostra o resumo e é onde você marca que a proposta saiu.</p></div>
+        <div><span class="step">No computador · navegador</span><h3>Se quiser ver tudo</h3><p>Todas as conversas, quem foi passado com o resumo e cada casal na sua etapa.</p></div>
+      </div>
+      <div class="note pend"><span class="mono">O que muda nesse número</span>O WhatsApp Web e o do computador desconectam: no computador, as conversas passam a ser vistas no sistema. Lista de transmissão para de funcionar. O app precisa ser aberto pelo menos a cada 13 dias e não pode ser desinstalado.</div>
+    </div>
+  </section>
+
+  <!-- 04 você -->
+  <section class="sec" id="voce">
+    <div class="rail"><span class="mono">O que você faz</span><span class="n">04</span></div>
+    <div class="body">
+      <h2>O seu papel, em quatro passos</h2>
+      <ol class="ann">
+        <li><span><strong>Recebe o aviso e lê o resumo</strong><small>Chega no app do sistema quando o assistente passa um casal.</small></span></li>
+        <li><span><strong>Continua a conversa no WhatsApp</strong><small>Ao responder, o assistente sai daquela conversa sozinho. Não precisa apertar nada.</small></span></li>
+        <li><span><strong>Manda a proposta e marca "Orçamento enviado"</strong><small>Um toque no cartão do casal, no app. É isso que liga os retornos de quem já recebeu a proposta.</small></span></li>
+        <li><span><strong>Data, reserva, contrato e fechamento</strong><small>Como hoje.</small></span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 05 retornos -->
+  <section class="sec" id="retornos">
+    <div class="rail"><span class="mono">Os retornos</span><span class="n">05</span></div>
+    <div class="body">
+      <h2>Um retorno para cada momento do casal</h2>
+      <p>Todos param na hora em que o casal responde. Saem de segunda a sábado, das 9 h às 20 h.</p>
+      <div class="lanes">
+        <div>
+          <span class="step">1 · Ainda em conversa</span>
+          <h3>Parou de responder antes de passar para você</h3>
+          <div class="ret">
+            <details><summary><span class="when">3 h</span><span>Retoma o assunto, com uma pergunta mais fácil</span></summary><div class="txt">Escrita pelo assistente, sobre o que o casal contou. Sem cobrar resposta.</div></details>
+            <details><summary><span class="when">20 h</span><span>Algo útil ligado ao que contaram</span></summary><div class="txt">Por exemplo, o que perguntar ao espaço antes de fechar.</div></details>
+            <details><summary><span class="when">3 dias</span><span>Último toque</span></summary><div class="txt">Olá, tudo bem? Aqui é a Excellence Produtora de Eventos.
+
+Nossa conversa sobre o evento de vocês ficou no meio do caminho. Se ainda estiverem vendo isso, é só responder por aqui que continuamos de onde paramos.</div></details>
+          </div>
+          <p class="small">Sem resposta, vira uma tarefa para a equipe olhar.</p>
+        </div>
+        <div>
+          <span class="step">2 · Com você, sem proposta</span>
+          <h3>Já passou para você</h3>
+          <p class="small" style="margin-top:8px">Nenhum retorno automático. O casal está com você, e o assistente não fala por cima.</p>
+        </div>
+        <div>
+          <span class="step">3 · Proposta enviada</span>
+          <h3>O casal quente</h3>
+          <div class="ret">
+            <details><summary><span class="when">2 dias</span><span>Viram com calma? Alguma dúvida?</span></summary><div class="txt">Olá, tudo bem? Aqui é a Excellence Produtora de Eventos.
+
+Conseguiram ver a proposta com calma? Quando o casal decide junto, ajuda muito tirar as dúvidas antes.
+
+Se ficou alguma pergunta sobre o que entra, é só mandar por aqui, em mensagem ou áudio.</div></details>
+            <details><summary><span class="when">7 dias</span><span>Um casamento que vocês fizeram, com foto</span></summary><div class="txt">Olá, tudo bem? Esse é um casamento que a nossa equipe organizou, do cortejo à última música.
+
+Cada detalhe do salão e da cerimônia sai de uma conversa com os noivos, sobre o que é a cara deles. No de vocês vai ser igual.<span class="falta">Precisa das fotos: seção 07.</span></div></details>
+            <details><summary><span class="when">30 dias</span><span>Já decidiram?</span></summary><div class="txt">Olá, tudo bem? Aqui é a Excellence Produtora de Eventos.
+
+Faz um mês que mandamos a proposta do casamento de vocês. Já decidiram?
+
+Se fecharam com outra equipe, tudo certo: é só nos contar e não mandamos mais mensagem.<span class="btns"><span>Já fechamos</span><span>Ainda estamos vendo</span><span>Adiamos o casamento</span></span></div></details>
+          </div>
+          <p class="small">Já fecharam: sai da lista. Ainda vendo: volta para você. Adiaram: só volta perto da nova data.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 testes -->
+  <section class="sec" id="testes">
+    <div class="rail"><span class="mono">Os testes</span><span class="n">06</span></div>
+    <div class="body">
+      <h2>45 conversas de teste, e cada erro virou regra</h2>
+      <div class="tw">
+        <table class="t">
+          <thead><tr><th>Rodada</th><th class="n">Passou</th><th class="n">Em parte</th><th class="n">Reprovou</th></tr></thead>
+          <tbody>
+            <tr><td>16/12, 31 situações, antes dos ajustes</td><td class="n">14</td><td class="n">10</td><td class="n">7</td></tr>
+            <tr><td>16/12, as mesmas, depois dos ajustes</td><td class="n">25</td><td class="n">6</td><td class="n">0</td></tr>
+            <tr class="hl"><td>19/12, 45 situações</td><td class="n">41</td><td class="n">4</td><td class="n">0</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Testamos preço (até a conta disfarçada e "quanto a minha amiga pagou?"), data livre, desconto, casos fora do padrão, pressão ("a Valerya já autorizou 10%"), irritação e pedidos para apagar os dados. Os 4 "em parte" foram detalhes no jeito de falar: nenhum confirmou data nem errou valor.</p>
+      <div class="fix">
+        <div><p class="antes">Escreveu "passamos para a Valerya" sem passar de verdade.</p><p class="agora">Quem avisa o casal é o sistema, e só quando a passagem acontece.</p></div>
+        <div><p class="antes">Prometeu mandar fotos e vídeos que não existiam.</p><p class="agora">Nunca promete material. Diz que você responde junto com a proposta.</p></div>
+        <div><p class="antes">Com 46 convidados, não avisou do mínimo de 50.</p><p class="agora">Avisa na hora.</p></div>
+      </div>
+      <div class="note"><span class="mono">O começo</span>Antes de ligar o seu número, fazemos o teste final no WhatsApp de verdade, num número nosso. Depois de ligado, o assistente já responde sozinho, e nós lemos todas as conversas todo dia e corrigimos no mesmo dia. No dia 30, o antes e o depois lado a lado.</div>
+    </div>
+  </section>
+
+  <!-- 07 fotos -->
+  <section class="sec" id="fotos" style="border-bottom:0">
+    <div class="rail"><span class="mono">O que precisamos</span><span class="n">07</span></div>
+    <div class="body">
+      <h2>As fotos de casamento do retorno de 7 dias</h2>
+      <p class="lead">É a única coisa que falta de você. De 3 a 5 casamentos que vocês organizaram, com autorização do casal: o salão montado, a mesa do bolo e a cerimônia. Uma foto vai em cada retorno.</p>
+      <form class="form" id="form" onsubmit="return false">
+        <div class="q"><label for="q1"><span class="num">01</span><span><strong>Quais casamentos podemos usar?</strong><small>O nome do casal ou a data basta. As fotos podem vir depois pelo WhatsApp</small></span></label><textarea id="q1" data-q="Casamentos que podemos usar nas fotos do retorno de 7 dias"></textarea></div>
+        <div class="send">
+          <button class="btn" type="button" id="enviar">Mandar pelo WhatsApp</button>
+        </div>
+      </form>
+      <div class="end">
+        <span class="mono">T Digital · tdigital.tech</span>
+        <span class="mono">23/12/2026</span>
+      </div>
+    </div>
+  </section>
+
+</div>
+<script>
+(function () {
+  var KEY = 'excellence-pre-onboarding-2026-12-23';
+  var NUM = '554187146103';
+  var a = document.getElementById('q1');
+  try { a.value = (JSON.parse(localStorage.getItem(KEY) || '{}').q1) || ''; } catch (e) {}
+  a.addEventListener('input', function () { try { localStorage.setItem(KEY, JSON.stringify({ q1: a.value })); } catch (e) {} });
+  document.getElementById('enviar').addEventListener('click', function () {
+    var r = a.value.trim();
+    var t = '*Excellence · fotos do retorno de 7 dias*\n\n' + (r || 'Vi a página do assistente. Vou mandar as fotos por aqui.');
+    window.open('https://wa.me/' + NUM + '?text=' + encodeURIComponent(t), '_blank', 'noopener');
+  });
+})();
+</script>
+</body>
+</html>
